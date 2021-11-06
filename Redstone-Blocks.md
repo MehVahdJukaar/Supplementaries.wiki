@@ -77,5 +77,22 @@ The rotation action will continue regardless if the block is powered or not and 
 * Once it's connected to a _fluid containing block_ behind it can pour those fluids in any possible fluid container block below it. This will only be possible in 250mb increment
 * _Fluid containing blocks_ include: Waterlogged blocks, Fluid tanks, Jars & goblets, Cauldrons (compatible with inspirations one too), special blocks like pancakes, tipped spikes, beehives and some modded ones like sappy logs or honey pots
 
+## Hourglass
+
+* Can be filled with any kind of sand, dust or powder or even slime and honey
+* Once filled the dust will slowly start falling downward with a time that depends on the material used
+* Can give a comparator output that depends on the remaining time. Useful for timed mechanisms
+* Can be reset by either rotating twice with a turn table or by shift clicking
+
+## Lock Block
+
+* Can be locked with a key similar to safes and netherite doors. See that section for more info
+* Once it interacts with a player that holds the correct key it will emit a redstone pulse
+
+## Sconce Lever
+
+* A mix between a sconce and a lever
+* If unlit it will have its properties reversed
+
 
 
