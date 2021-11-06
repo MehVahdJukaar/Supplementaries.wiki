@@ -2,6 +2,7 @@
 
 * Vanilla and modded lanterns can now be placed on walls!
 * Wall lanterns are animated and will swing if they are hit by an entity
+* Animation and fancy renderer can be disabled and replaced with a static block model in the config. This could give a very slight fps boost
 
 ## Custom Map Markers
 
@@ -43,7 +44,7 @@
 
 ## Misc
 
-* Inserting a Pancake into a Jukebox will play a new tune!
+* Inserting a Pancake into a Jukebox will play a new tune, Pancake Music (Credits to STiiX)
 * Notch apples can now be... unenchanted??
 * Vines can be placed below campfires
 * Added a /roll command to roll a random dice
