@@ -137,3 +137,20 @@
 * Click on one with a compass to make it point toward the pointer position (either the world spawn or lodestone position)
 * Like all signs they support dyes and inks
 
+## Flower Box
+
+* Like a flower pot but can hold up to 3 plants
+* Can also hold double plants
+* Can be placed in the middle of a block or to the side in all directions
+
+## Statue
+
+* Can hold an item in hand
+* Some items have special visuals like candles, tools and swords
+* When powered with redstone it will wave
+* Patreons and donators can access unique statues with their skins through renaming one with their name
+
+## Copper and Crimson Lanterns
+
+* New lantern like blocks
+* Can be turned on with a flint and steel and off with an empty hand
