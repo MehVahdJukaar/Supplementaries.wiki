@@ -24,10 +24,26 @@
 * Once lit up the trail will quickly start to consume itself and it will propagate to the next one
 * Lit trails can ignite tnt, set flammable blocks on fire or light up blocks that can be lit up, like campfires or candles alike
 
+## Zombie Horse Conversion
+
+* Feeding a stack of rotten flesh to a owned skeleton horse will slowly convert it into a zombie horse
+* Additionally zombie horses can breath underwater just like skeleton ones
+
+## Placeable Books
+
+* Enchanted and normal books can be placed and thus have a block form
+* By default normal books can be piled horizontally and will have a random color assigned to them
+* Enchanted Books will be piled up vertically
+* This supports colored books from Inspirations mod and Tomes from Quark mod
+* By enabling mixed books in the config one can mix and match any book with eachoter and, for example, place enchanted books sideways
+* Placeable book and quill can also be enabled in the configs but will require shift clicking to place
+* Enchanted books can display with their enchant glint. This also can be enabled in the configs. This features also has support for Enchanted Books Redesign mod
+
 
 
 ## Misc
 
+* Inserting a Pancake into a Jukebox will play a new tune!
 * Notch apples can now be... unenchanted??
 * Vines can be placed below campfires
 * Added a /roll command to roll a random dice
