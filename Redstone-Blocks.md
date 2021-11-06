@@ -58,8 +58,24 @@ The rotation action will continue regardless if the block is powered or not and 
 * Can be placed facing any direction
 * When stepped on, if not powered, it will compress
 
+## Redstone Illuminator
 
+* Gives off a light output that is inversely proportional to its current redstone power. This means it's on by default
 
+## Crank
+
+* Provides a variable redstone signal that depends on its turn ratio. Basically a an analog lever
+* Can be turned clockwise or counterclockwise (shift right click) 
+
+## Faucet
+
+* An extremely powerful multi purpose block
+* Can be activated by right clicking its handle
+* When powered its active and non active status will be inverted
+* Can extract items from the inventory below and spill them right below its nozzle with a one second interval
+* If placed next to a _fluid containing block_ it will start dripping fluid particles and show a visual fluid tray right below it if it's active
+* Once it's connected to a _fluid containing block_ behind it can pour those fluids in any possible fluid container block below it. This will only be possible in 250mb increment
+* _Fluid containing blocks_ include: Waterlogged blocks, Fluid tanks, Jars & goblets, Cauldrons (compatible with inspirations one too), special blocks like pancakes, tipped spikes, beehives and some modded ones like sappy logs or honey pots
 
 
 
