@@ -70,6 +70,7 @@
 
 * Inserting a Pancake into a Jukebox will play a new tune, Pancake Music (Credits to STiiX)
 * Added a new Bomb themed painting
+* Shulker Shells can be worn in the head slot
 * Notch apples can now be... unenchanted??
 * Vines can be placed below campfires
 * Added a /roll command to roll a random dice
