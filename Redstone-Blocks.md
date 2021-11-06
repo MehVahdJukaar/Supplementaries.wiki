@@ -33,6 +33,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Toggling the block by right clicking will reverse the rotation direction
 * Can be placed facing all directions
 * Also constantly rotates entities that are standing on it (only works when facing upwards)
+* Rotation period starts at 4 ticks for 15 power and increases lineraly until it reaches 60 ticks at 1 power
 
 ## Pulley Block
 
@@ -97,6 +98,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Once filled the dust will slowly start falling downward with a time that depends on the material used
 * Can give a comparator output that depends on the remaining time. Useful for timed mechanisms
 * Can be reset by either rotating twice with a turn table or by shift clicking
+* To view or edit the timings for each items you can check the configs
 
 ## Lock Block
 
