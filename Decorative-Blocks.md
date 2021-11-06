@@ -72,4 +72,28 @@
 * A new medieval themed decorative block that goes hand it hand with framed blocks
 * When daub is placed inside a framed block it will convert into the respective wattle and daub
 
+## Safe
+
+* Acts as a sort of upgraded shulker box that is fire resistant
+* Safes can be locked with a key. Once this is done their content will only be available to players that have the correct key in their inventory. See the key section for more info
+* An optional config is avialable in the configs that allows them to get bounded to the first player the places them, without the need to use a key
+* To unlock and clear the ownership of a safe simply shift click on it with its key or a tripwire hook if simple safes are enabled
+* In the configs one can also enable an option to make them indestructible unless one holds the correct key
+
+## Netherite Doors & Trapdoors
+
+* Just like safes they can be locked with keys. Once this is done only a key owner can interact with them
+* By default they are accessible to anyone until first locked
+
+## Gold Doors & Trapdoors
+
+* When powered by redstone will disable any interaction with any player
+* This means that a powered door cannot be opened or closed regardless of its state
+
+## Iron Gates
+
+* Decorative item that acts as an upgraded fence gate
+* Can visually connect with other gates that are placed ontop of them
+
+
 
