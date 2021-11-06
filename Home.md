@@ -1,5 +1,7 @@
 ## Welcome to the Supplementaries wiki!
-This is still a work in progress so be patient
+
+![](https://i.imgur.com/HZOe56b.png)
+
 
 ### Features
 
@@ -7,7 +9,5 @@ This is still a work in progress so be patient
 * Decorative Blocks
 * Tools and Items
 * Tweaks
-
-![](https://i.imgur.com/HZOe56b.png)
 
 
