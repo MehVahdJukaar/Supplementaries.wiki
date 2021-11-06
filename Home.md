@@ -11,7 +11,7 @@
 * [Tweaks](https://github.com/MehVahdJukaar/Supplementaries/wiki/Tweaks)
 * [World and Entities](https://github.com/MehVahdJukaar/Supplementaries/wiki/World-and-Entities)
 
-### ## Configs
+### Configs
 
 * Supplementaries is a highly customizable mod and includes many options to tweak it exactly how you want
 * 3 configuration files are included in the config directory:
