@@ -1,0 +1,2 @@
+Curseforge page:
+https://www.curseforge.com/minecraft/mc-mods/supplementaries
