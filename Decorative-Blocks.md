@@ -31,6 +31,14 @@
 * The text resolution that is getting displayed depends on the amount of text in a page. Add whitespaces to make it render smaller
 * Once given a redstone pulse it will turn the currently displayed page onto the next one
 
+## Fodder
+
+* A layered block that serves as a way to automatically feed animals
+* Many animals (controlled via a tag) will try to eat a layer out of the block when they are hungry
+* When eaten it will make baby animals age faster and will set adults in love
+* Can be placed down with dispensers
+* Clicking with a hoe will remove and destroy one layer
+
 ## Bamboo Spikes
 
 * Spikes that will slow and damage all the mobs that walk in them
