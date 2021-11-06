@@ -39,3 +39,37 @@
 * Tipped spikes can hold 16 potion charges
 * Each charged will only be consumed when an entity that does not have the potion effect applied walk on them
 
+## Planter
+
+* Can support any plant or crop without the need of water, useful for nether farms
+* Also prevent the crop from being trampled
+* Have optional farmers delight rich soil support
+
+## Hanging Signs
+
+* Can hold and display either text, an item or a banner pattern
+* Can be attached to the bottom of a block or to the side and will visually connect to fences and walls
+* Will visually swing when hit by entities
+
+## Blackboard
+
+* Can be written on to create interesting pattern in black and white. Basically a bare bones MS Paint in Minecraft
+* Can also be directly edited without the GUI by holding a dye item. This also supports other mods like chalk or similar items like quatz or coal. Doing so won't consume the item
+* Will keep its drawing when broken. 
+* The current drawing can be previewed using the item tool tip
+* Blackboards can be duplicated just like banners
+* Can be cleared by using a sponge on them
+* Colored blackboards can be enabled in the configs
+
+## Framed Blocks
+
+* Framed blocks come in 3 shapes: Braces, Cross Braces and Frames
+* Each of them can visually hold any solid block inside. This allows to make every block into a framed one. To do so simply click on it with said block
+* An option to frame any block when clicking on it with this item is available in the configs
+
+## Daub and Wattle & Daub
+
+* A new medieval themed decorative block that goes hand it hand with framed blocks
+* When daub is placed inside a framed block it will convert into the respective wattle and daub
+
+
