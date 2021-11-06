@@ -49,6 +49,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Its output can be read with a comparator which will give off a signal from 0 to 15 that is proportional to the in-game time which is from 0 to 24
 * Provides a way to have accurate time keeping in game, not obtainable otherwise (daylight sensors are rendered useless when it's raining for example)
 * Gives off a block update detectable by an observer each time an in-game hour passes
+* Like all clocks does not work in the nether
 
 ## Bellows
 
