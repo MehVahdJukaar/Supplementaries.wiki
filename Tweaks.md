@@ -35,6 +35,7 @@
 * Enchanted and normal books can be placed and thus have a block form
 * By default normal books can be piled horizontally and will have a random color assigned to them
 * Enchanted Books will be piled up vertically
+* Placed books can give enchanting power to enchanting tables. The power given depends on the number and type of books used
 * This supports colored books from Inspirations mod and Tomes from Quark mod
 * By enabling mixed books in the config one can mix and match any book with eachoter and, for example, place enchanted books sideways
 * Placeable book and quill can also be enabled in the configs but will require shift clicking to place
