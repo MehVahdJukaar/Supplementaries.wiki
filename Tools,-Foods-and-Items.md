@@ -34,3 +34,21 @@
 * To clear the ownership simply shift click with the correct key on the locked block
 * To open a locked block you won't need to have the correct key in hand, it just needs to be in your inventory or Curio slot
 
+## Candy
+
+* A simple food item that is fast to eat and will fill up half a hunger bar
+* One might experience side effect if too many are eaten at once
+
+## Pancakes
+
+* Similar to cakes they can only be eaten when placed
+* Can be placed in a pile of up to 8
+* Honey can be poured on them (either via faucet or by clicking with a bottle) 
+* They can also accept other toppings such as chocolate and syrup, available for compatibility with other mods that add such items
+* Pancakes with honey, chocolate or syrup will give a short speed effect when eaten
+
+## Flax
+
+* Flax seeds can be rarely found in chests (most noticeably the pillager outpost chest), sold by the wandering trader or obtained through wild flax
+* Flax is a plant that grows two blocks tall and can be farmed to craft many newly added blocks such as ropes, sacks, fodder and doormats
+
