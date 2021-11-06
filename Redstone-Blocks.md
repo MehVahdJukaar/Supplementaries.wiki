@@ -49,5 +49,17 @@ The rotation action will continue regardless if the block is powered or not and 
 * Provides a way to have accurate time keeping in game, not obtainable otherwise (daylight sensors are rendered useless when it's raining for example)
 * Gives off a block update detectable by an observer each time an in-game hour passes
 
+## Bellows
+
+* When powered will push air infront of it with frequency that is proportional to its redstone power. All the effects here described are affected by this
+* When pushing air it will push entities that are infront of it away, up to a 5 blocks distance
+* Speeds up furnace-like blocks that are right next to it
+* Refreshes fire blocks in-front of it. Fire blocks that are up to a 2 blocks distance will be kept alive indefinitely
+* Can be placed facing any direction
+* When stepped on, if not powered, it will compress
+
+
+
+
 
 
