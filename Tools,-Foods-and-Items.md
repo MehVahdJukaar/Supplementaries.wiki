@@ -12,6 +12,21 @@
 * Can be bound to a specific pet by clicking it on the pet
 * A bounded flute will only call the pet that it was bound to
 
+## Bomb & Blue Bomb
+
+* A consumable projectile that will explode wherever it lands
+* Such explosion will only deal damage to mobs without destroying any block, with the exception of blocks that can be removed by water like tall grass
+* Blue Bombs are a more powerful version of bombs. They can be found by exploring, usually in chests
+* A blue bomb explosion will deal significant area damage to entities, will set them on fire and will afflict them with a weakness debuff
+* Blue Bombs do not explode on impact, instead they will flash once they hit something, giving players a split second to react, then they will detonate
+
+## Rope Arrow
+
+* Once shot it will try to deploy a rope coil wherever it lands
+* Can be crafted to hold up to 24 ropes (can be configured in the configs)
+* Useful when adventuring caves
+* Shot rope arrows will retain all the ropes they didn't place so remember to pick them back up
+
 ## Key
 
 * Keys are used to lock Safes, Netherite Doors, Netherite Trapdoors and Lock Blocks
