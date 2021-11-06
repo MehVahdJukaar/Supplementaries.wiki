@@ -14,6 +14,7 @@
 * When activated it extends like a piston and will propel any entities that lie ontop of it in the direction it's moving, twice as far as the vanilla piston-slime block setup. 
 * Additionally, it can also push you up if you were to fall on it from a certain height when it's already extended. Try it out, it's really fun!
 * Cannot push blocks like a normal piston, only entities
+* Allows entities that stand on an extended one to jump slightly higher
 
 ## Speaker Block
 
