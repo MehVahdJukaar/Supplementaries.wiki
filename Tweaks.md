@@ -2,7 +2,7 @@
 
 * Vanilla and modded lanterns can now be placed on walls!
 * Wall lanterns are animated and will swing if they are hit by an entity
-* Animation and fancy renderer can be disabled and replaced with a static block model in the config. This could give a very slight fps boost
+* Animation and fancy renderer can be disabled and replaced with a static block model in the config. This could give a very slight fps boost (this option is also always on when looking at them at a certain distance)
 
 ## Custom Map Markers
 
