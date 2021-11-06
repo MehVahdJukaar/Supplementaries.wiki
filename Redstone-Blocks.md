@@ -32,3 +32,22 @@ The rotation action will continue regardless if the block is powered or not and 
 * Toggling the block by right clicking will reverse the rotation direction
 * Can be placed facing all directions
 * Also constantly rotates entities that are standing on it (only works when facing upwards)
+
+## Pulley Block
+
+* Has a single inventory slot which can accept any chain or rope like block
+* It cannot be powered by redstone
+* When a turn table rotates the block (providing it's connected to the right axis) it will start deploying or retracting the items it's holding in its inventory, depending if it's getting rotated clock-wise or counter clock-wise
+* If a rope below it is retracted manually by shift clicking (see the rope section), the resulting rope item will get redirected in the pulley inventory
+* When rotated it will also rotate all the pulleys adjacent to it that are facing the same axis
+* Can also be rotated by using a crank
+
+## Clock Block
+
+* Visually displays the current in-game time. The Hour hand indicates the current in-game hour while the minute hand ticks every irl second
+* Its output can be read with a comparator which will give off a signal from 0 to 15 that is proportional to the in-game time which is from 0 to 24
+* Provides a way to have accurate time keeping in game, not obtainable otherwise (daylight sensors are rendered useless when it's raining for example)
+* Gives off a block update detectable by an observer each time an in-game hour passes
+
+
+
