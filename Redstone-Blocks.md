@@ -22,3 +22,13 @@
 * Its radius(volume) and message can be edited via its gui
 * Can be renamed in an anvil to change the name that will be displayed in chat. Rename it "" to get rid of it completely
 
+## Turn Table
+
+* Can change the orientation of the block that it's facing
+* Once powered it will initiate a rotation action which will take time depending on the signal strength it is receiving. 
+The rotation action will continue regardless if the block is powered or not and it's indicated by a red light on the block itself
+* If given a short pulse it will only perform one rotation
+* Rotation frequency (or speed for entities) depends on the redstone power the block has
+* Toggling the block by right clicking will reverse the rotation direction
+* Can be placed facing all directions
+* Also constantly rotates entities that are standing on it (only works when facing upwards)
