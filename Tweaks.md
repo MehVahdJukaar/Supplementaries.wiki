@@ -17,4 +17,20 @@
 * The list of possible structures they can lead to are: Jungle Temples, Desert Pyramids, Villages, Shipwrecks, Mineshafts, Ruined Portals, Witch Huts, Igloo, Pillager Outposts, Ocean Ruin, End Cities and Bastions
 * Additionally one can easily add new custom maps that can lead to any structure of their choosing via the provided configs
 
+## Placeable Gunpowder
 
+* Gunpowder trails can be placed on the ground
+* They can be lit up via fire arrows, fire charges, fire, lava, magma blocks and other fire sources
+* Once lit up the trail will quickly start to consume itself and it will propagate to the next one
+* Lit trails can ignite tnt, set flammable blocks on fire or light up blocks that can be lit up, like campfires or candles alike
+
+
+
+## Misc
+
+* Notch apples can now be... unenchanted??
+* Vines can be placed below campfires
+* Added a /roll command to roll a random dice
+* Crossbows loaded with tipped arrows will have their arrow tip texture change color accordingly
+* Brewing stand potion texture will now change color depending on the contained potion in each slot
+* Added right click action to the clock item which will function just like clicking on a clock block
