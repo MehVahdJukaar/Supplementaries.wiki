@@ -15,8 +15,8 @@
 
 * Supplementaries is a highly customizable mod and includes many options to tweak it exactly how you want
 * 3 configuration files are included in the config directory:
-* Supplementaries-common.toml for common configuration
-* Supplementaries-client.toml for stuff only needed on the client (animations and visual stuff)
-* Supplementaries-registry.toml for disabling and enabling entire features and blocks
+* `supplementaries-common.toml` for common configuration
+* `supplementaries-client.toml` for stuff only needed on the client (animations and visual stuff)
+* `supplementaries-registry.toml` for disabling and enabling entire features and blocks
 * Be sure to check them out since many optional features are included in them. As an example you can enable colored blackboards
 
