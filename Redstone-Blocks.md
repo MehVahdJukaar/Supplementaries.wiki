@@ -50,6 +50,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Provides a way to have accurate time keeping in game, not obtainable otherwise (daylight sensors are rendered useless when it's raining for example)
 * Gives off a block update detectable by an observer each time an in-game hour passes
 * Like all clocks does not work in the nether
+* Clicking on it will display the current time as a status message
 
 ## Bellows
 
