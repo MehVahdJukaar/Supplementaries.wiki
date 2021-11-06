@@ -187,4 +187,8 @@
 * Jars can store up to 12 bottles (or 3k mb) of fluids. This follows the same logic that goblets use. Refer to that section for more information
 * If enabled in the configs, one can drink directly from jars, both in item and block form
 
+## New Building Blocks
+
+* New Blocks: Blackstone Tiles & Lantern, Stone Tiles & Lantern, Deepslate Lantern, Endstone Lanter, Checker Block
+* Just some simple building blocks that I felt were missing. Oddly enough that's all. Crazy I know xD
 
