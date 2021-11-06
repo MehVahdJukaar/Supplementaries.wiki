@@ -171,5 +171,20 @@
 
 ## Cages
 
+* Can be used to capture small animals and mobs
+* To do so right or left click a mob with a cage item
+* Right click with a full cage to release the mob
+* To place the block down you will need to shift right click
+* The list of mobs that can be captured can is controlled by an entity tag which already includes many modded mobs
+* One can also enable a dynamic list which will whitelist all mobs that are detected to be small enough
+* Captured mobs will not age nor be interactable and some will have some custom animations. Chickens can still lay eggs while captured
+
+## Jars
+
+* Can store up to 12 cookie like items. Include many modded ones
+* Stored cookies can be directly rated by interacting with it
+* Just like cages it can store and capture small mobs. The whitelist is different though
+* Jars can store up to 12 bottles (or 3k mb) of fluids. This follows the same logic that goblets use. Refer to that section for more information
+* If enabled in the configs, one can drink directly from jars, both in item and block form
 
 
