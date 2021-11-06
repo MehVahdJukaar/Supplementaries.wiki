@@ -11,5 +11,5 @@ It's also perfect for steampunk builds!
 
 ## Spring Launcher 
 
-When activated it extends like a piston and will propel any entities that lie optop of it in the direction it's moving, twice as far as the vanilla piston-slime block setup. 
+When activated it extends like a piston and will propel any entities that lie ontop of it in the direction it's moving, twice as far as the vanilla piston-slime block setup. 
 Additionally, it can also push you up if you were to fall on it from a certain height when it's already extended. Try it out, it's really fun!
