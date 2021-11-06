@@ -154,3 +154,22 @@
 
 * New lantern like blocks
 * Can be turned on with a flint and steel and off with an empty hand
+
+## Sack
+
+* Acts as an early game shulker box with 9 slots
+* Sacks are heavy and when carrying more than 2 the player will be slowed down
+* Is a gravity block and will deal damage when it falls on an entity. Damage is less than an anvil but grater than sand
+* Its slots and properties are configurable in the configs
+
+## Goblets
+
+* Can hold and display any liquid
+* Valid liquids include normal fluids, potions, honey, milk and so many others with support from many mods too. If you see something in a bottle or bowl it can likely be accepted as a fluid.
+* Any displayed liquid, if drinkable, can be drinked directly and instantly by clicking on it.
+* Interacts with comparators
+
+## Cages
+
+
+
