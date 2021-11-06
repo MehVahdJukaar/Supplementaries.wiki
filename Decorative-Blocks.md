@@ -107,3 +107,33 @@
 * The opposite is also true and can be achieved by shift clicking a rope with an empty hand. This will pull up the last attached block. Useful for wells
 * Ropes can be placed and will dynamically wrap themselves against many fence like blocks such as walls, beams and posts. This includes many many mods that also add horizontal facing ones like Quark's posts
 
+## Flint Block
+
+* A decorative and storage block that can provide a use for your extra flints
+
+## Feather Block
+
+* Extremely fluffy!
+* When fallen or stepped upon will emit feather particles and will let the player slowly fall into it, negating all fall damage
+
+## Doormat
+
+* Can hold and display 3 lines of text
+* Cats will occasionally sit on it
+* One single item can be hidden below it. To do so shift click on any face except the top one
+
+## Sconce, Candelabras and Candle Holders
+
+* Decorative items that are meant to provide an alternative to torches
+* Can be lit with flint and still, fire charges, fire arrows or placeable gunpowder
+* Can be unilt by waterlogging or by using a water splash potion
+* Won't break when waterlogged
+
+## Sign Posts
+
+* Up to two of them can be placed on any fence
+* Their orientation depends on the way the player faces when placing them
+* Their direction is always set but it can be reversed by shift clicking one
+* Click on one with a compass to make it point toward the pointer position (either the world spawn or lodestone position)
+* Like all signs they support dyes and inks
+
