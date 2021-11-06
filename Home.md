@@ -3,7 +3,7 @@ This is still a work in progress so be patient
 
 ### Features
 
-* Redstone Blocks
+* [Redstone Blocks](https://github.com/MehVahdJukaar/Supplementaries/wiki/Redstone-Blocks)
 * Decorative Blocks
 * Tools and Items
 * Tweaks
