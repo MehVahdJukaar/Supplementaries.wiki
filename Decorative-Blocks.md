@@ -95,5 +95,15 @@
 * Decorative item that acts as an upgraded fence gate
 * Can visually connect with other gates that are placed ontop of them
 
+## Ropes
 
+* Can be placed against a ceiling, on a fence or wall or next to an already placed rope
+* Just like scaffolding they can only go that far out horizontally from their closest support until they are no longer supported
+* Vertical ropes have no hitbox and can be climbed
+* Horizontal ropes do have a hitbox and can be walked on, albeit at a slower paste
+* Ropes can be instantly broken by punching them or a projectile and doing so will also break connected ropes which are being supported. 
+* Shearing a rope will make remove its bottom connection
+* Placing a rope against an existing vertical one will result in the rope getting extended downwards, pushing all blocks that are attached to the bottom most rope
+* The opposite is also true and can be achieved by shift clicking a rope with an empty hand. This will pull up the last attached block. Useful for wells
+* Ropes can be placed and will dynamically wrap themselves against many fence like blocks such as walls, beams and posts. This includes many many mods that also add horizontal facing ones like Quark's posts
 
