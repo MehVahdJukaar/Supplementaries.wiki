@@ -41,17 +41,39 @@
 * Placeable book and quill can also be enabled in the configs but will require shift clicking to place
 * Enchanted books can display with their enchant glint. This also can be enabled in the configs. This features also has support for Enchanted Books Redesign mod
 
+## Ceiling Banners
+
+* Banners can be placed on the bottom of a block
+* They can also be attached directly to horizontally placed ropes
+
 ## Bell Chain Ringing
 
 * One can now interact with a set of chains or ropes attached to the bottom of a bell. Doing so will ring the bell itself
 * Bells will also visually connect to those chains and ropes. Currently Doesn't work with Flywheel installed
 
+## Throwable Bricks
+
+* Introducing _vandalism_ in Minecraft! Throw bricks at your foes
+* Thrown bricks can break glass blocks in a random pattern
+
+## XP Bottling
+
+* By shift clicking on an enchanting table with a bottle or jar you will be able to bottle some of your experience inside it at the cost of some health
+
+## Placeable Sticks and Rods
+
+* Sticks can be placed on the ground, up to 3 in the same block
+* Blaze Rods can also be placed down with similar properties
+* Blaze rods will damage entities standing on them, setting them on fire. When submerged in water they will emit bubbles
+
 ## Misc
 
 * Inserting a Pancake into a Jukebox will play a new tune, Pancake Music (Credits to STiiX)
+* Added a new Bomb themed painting
 * Notch apples can now be... unenchanted??
 * Vines can be placed below campfires
 * Added a /roll command to roll a random dice
 * Crossbows loaded with tipped arrows will have their arrow tip texture change color accordingly
 * Brewing stand potion texture will now change color depending on the contained potion in each slot
 * Added right click action to the clock item which will function just like clicking on a clock block
+
