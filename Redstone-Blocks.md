@@ -83,6 +83,14 @@ The rotation action will continue regardless if the block is powered or not and 
 * Faucets that have a liquid behind them can solidify concrete blocks below them
 * If connected to a fluid and opened, one can click on its sprout opening with a bottle or empty hand to directly interact with the fluid source (in other words drinking from it)
 
+## Magma Cream Block
+
+* When pushed by a piston it will only attach itself with the block that faces its sticky (yellow) face
+* Lateral faces will act in a sort of semi-sticky way where they will stick but only to other magma blocks that are facing the same direction
+* Acts as a sort of directional slime block
+* Such functionality depends on the Quark mod
+* Can damage entities that are standing on it
+
 ## Hourglass
 
 * Can be filled with any kind of sand, dust or powder or even slime and honey
