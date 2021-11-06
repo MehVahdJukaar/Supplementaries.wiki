@@ -37,11 +37,14 @@
 * Enchanted Books will be piled up vertically
 * Placed books can give enchanting power to enchanting tables. The power given depends on the number and type of books used
 * This supports colored books from Inspirations mod and Tomes from Quark mod
-* By enabling mixed books in the config one can mix and match any book with eachoter and, for example, place enchanted books sideways
+* By enabling mixed books in the config one can mix and match any book with each other and, for example, place enchanted books sideways
 * Placeable book and quill can also be enabled in the configs but will require shift clicking to place
 * Enchanted books can display with their enchant glint. This also can be enabled in the configs. This features also has support for Enchanted Books Redesign mod
 
+## Bell Chain Ringing
 
+* One can now interact with a set of chains or ropes attached to the bottom of a bell. Doing so will ring the bell itself
+* Bells will also visually connect to those chains and ropes. Currently Doesn't work with Flywheel installed
 
 ## Misc
 
