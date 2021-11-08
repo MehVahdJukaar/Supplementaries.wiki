@@ -9,7 +9,7 @@
 ## Flute
 
 * Can be played to summon nearby non sitting owned pets to the player
-* Can be bound to a specific pet by clicking it on the pet
+* Can be bound to a specific pet (or horse) by clicking it on the animal in question
 * A bounded flute will only call the pet that it was bound to
 
 ## Bomb & Blue Bomb
