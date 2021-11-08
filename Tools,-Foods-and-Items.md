@@ -46,6 +46,7 @@
 * Honey can be poured on them (either via faucet or by clicking with a bottle) 
 * They can also accept other toppings such as chocolate and syrup, available for compatibility with other mods that add such items
 * Pancakes with honey, chocolate or syrup will give a short speed effect when eaten
+* You can also insert a pancake in a jukebox for some sick tunes!
 
 ## Flax
 
