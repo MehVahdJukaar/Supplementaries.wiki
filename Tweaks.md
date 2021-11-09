@@ -66,6 +66,11 @@
 * Blaze Rods can also be placed down with similar properties
 * Blaze rods will damage entities standing on them, setting them on fire. When submerged in water they will emit bubbles
 
+## Raked Gravel
+
+* Use a hoe on a block of gravel to rake it in the direction you are facing
+* Unlike farmland it can be tilled in all directions and can curve too
+
 ## Misc
 
 * Inserting a Pancake into a Jukebox will play a new tune, Pancake Music (Credits to STiiX)
