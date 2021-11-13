@@ -33,7 +33,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Toggling the block by right clicking will reverse the rotation direction
 * Can be placed facing all directions
 * Also constantly rotates entities that are standing on it (only works when facing upwards)
-* Rotation period starts at 4 ticks for 15 power and increases lineraly until it reaches 60 ticks at 1 power
+* Rotation period starts at 4 ticks for 15 power and increases linerily until it reaches 60 ticks at 1 power
 
 ## Pulley Block
 
