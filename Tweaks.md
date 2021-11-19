@@ -71,6 +71,10 @@
 * Use a hoe on a block of gravel to rake it in the direction you are facing
 * Unlike farmland it can be tilled in all directions and can curve too
 
+## Double Cakes
+* Cakes can now be stacked ontop of eachother creating a double cake!
+* Additionally vanilla cakes can now be eaten from all sides
+
 ## Misc
 
 * Inserting a Pancake into a Jukebox will play a new tune, Pancake Music (Credits to STiiX)
