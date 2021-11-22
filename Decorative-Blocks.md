@@ -35,7 +35,7 @@
 
 * A layered block that serves as a way to automatically feed animals
 * Many animals (controlled via a tag) will try to eat a layer out of the block when they are hungry
-* When eaten it will make baby animals age faster and will set adults in love
+* When eaten it will make baby animals age faster and will set adults in love. Uses the vanilla cooldown
 * Can be placed down with dispensers
 * Clicking with a hoe will remove and destroy one layer
 
