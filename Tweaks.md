@@ -80,10 +80,12 @@
 * Inserting a Pancake into a Jukebox will play a new tune, Pancake Music (Credits to STiiX)
 * Added a new Bomb themed painting
 * Shulker Shells can be worn in the head slot
+* Flower pots can how be hanged from the ceiling
 * Notch apples can now be... unenchanted??
 * Vines can be placed below campfires
 * Added a /roll command to roll a random dice
 * Crossbows loaded with tipped arrows will have their arrow tip texture change color accordingly
 * Brewing stand potion texture will now change color depending on the contained potion in each slot
 * Added right click action to the clock item which will function just like clicking on a clock block
+* You can... catch Taters in a jar?? 0.0
 
