@@ -24,6 +24,13 @@
 * Can be crafted from existing banners and come in all colors
 * Can be lowered and raised if placed on top a pole made with placeable sticks
 
+## Ash
+
+* When a block is burned by fire it will have a change to create one of more ash layer, depending in its flammability
+* Ash layers are affected by gravity and can pile up
+* Can be harvested with a shovel and is used to craft soap
+* Rain will slowly wash away ash layers
+
 ## Soap Block
 
 * Makes entities that walk on it "slip"
