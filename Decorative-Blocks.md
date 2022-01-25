@@ -24,6 +24,11 @@
 * Can be crafted from existing banners and come in all colors
 * Can be lowered and raised if placed on top a pole made with placeable sticks
 
+## Soap Block
+
+* Makes entities that walk on it "slip"
+* Can be placed next to a wet sponge which is in contact with a bellow to make the setup emit bubble particles
+
 ## Notice Board
 
 * Can hold and display either a written book, a map or a banner pattern
