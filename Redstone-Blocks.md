@@ -62,6 +62,8 @@ The rotation action will continue regardless if the block is powered or not and 
 * Refreshes fire blocks in-front of it. Fire blocks that are up to a 2 blocks distance will be kept alive indefinitely
 * Can be placed facing any direction
 * When stepped on, if not powered, it will compress
+* Can speed up copper aging if placed right next to one
+* If placed in front of a wet sponge that is in contact with a soap block they are able to blow bubbles!
 
 ## Redstone Illuminator
 
