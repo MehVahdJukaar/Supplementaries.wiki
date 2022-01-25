@@ -44,6 +44,13 @@
 * Can be recharged by crafting it with soap
 * If enchanted with Stasis it gains an actual useful functionality which allows it to place fancy soap bubble blocks in mid air wherever you aim
 
+## Antique Ink
+
+* A rare item which is often found in urns
+* Can be used on any sign to change its font to a fancy "Antiquable" font
+* Can be crafted with a map to turn it into a Antique Map, giving it a treasure map like look
+* Can be crafted with a globe to get a Sepia Globe
+
 ## Key
 
 * Keys are used to lock Safes, Netherite Doors, Netherite Trapdoors and Lock Blocks
