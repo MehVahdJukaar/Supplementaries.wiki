@@ -27,6 +27,7 @@
 
 * Can be crafted with many dyed items to revert them to their default or white state. Works with many modded ones too
 * Can be used on copper like blocks to clean away any waxing and oxidation in one use
+* Can also wash away blackboards and tipped spikes
 
 ## Bomb & Blue Bomb
 
