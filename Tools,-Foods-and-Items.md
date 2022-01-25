@@ -11,6 +11,17 @@
 * Can be played to summon nearby non sitting owned pets to the player
 * Can be bound to a specific pet (or horse) by clicking it on the animal in question
 * A bounded flute will only call the pet that it was bound to
+* When used will play a random song from a selected list
+* Extra songs can be easily recorded with the /supplementaries record command and can be added with a datapack
+
+## Wrench
+
+* Wrenches are a handy tool which can be used to rotate any kind of rotateable block
+* They even work on blocks you might not expect them to like signs, way signs, double skulls, double chests and beds
+* Shift right click to reverse the rotation direction
+* The rotation axis will be the one of the face you click
+* They can also rotate some entities like item frames and armor stand (this interaction requires left clicking tho)
+* Additionally wrenches double as a fast melee weapon which deals same damage as a wooden sword but is much faster and can even be enchanted with knockback
 
 ## Bomb & Blue Bomb
 
@@ -26,6 +37,12 @@
 * Can be crafted to hold up to 24 ropes (can be configured in the configs)
 * Useful when adventuring caves
 * Shot rope arrows will retain all the ropes they didn't place so remember to pick them back up
+
+## Bubble Blower
+
+* A fun novelty item which you can use to blow soap bubbles at your friends
+* Can be recharged by crafting it with soap
+* If enchanted with Stasis it gains an actual useful functionality which allows it to place fancy soap bubble blocks in mid air wherever you aim
 
 ## Key
 
