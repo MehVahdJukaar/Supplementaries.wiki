@@ -23,6 +23,11 @@
 * They can also rotate some entities like item frames and armor stand (this interaction requires left clicking tho)
 * Additionally wrenches double as a fast melee weapon which deals same damage as a wooden sword but is much faster and can even be enchanted with knockback
 
+## Soap
+
+* Can be crafted with many dyed items to revert them to their default or white state. Works with many modded ones too
+* Can be used on copper like blocks to clean away any waxing and oxidation in one use
+
 ## Bomb & Blue Bomb
 
 * A consumable projectile that will explode wherever it lands
