@@ -181,6 +181,8 @@
 * Sacks are heavy and when carrying more than 2 the player will be slowed down
 * Is a gravity block and will deal damage when it falls on an entity. Damage is less than an anvil but grater than sand
 * Its slots and properties are configurable in the configs
+* Can be interacted with similar to a bundle
+* With quark installed it also has a fancy tooltip
 
 ## Goblets
 
