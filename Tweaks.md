@@ -10,6 +10,12 @@
 * The supported blocks are: Beacon, Beds, Sign Posts, Nether Portal, Conduit, Lodestone, Respawn Anchors, End Portal and Flags
 * Some of these blocks will show the block name if they hold text or are renamed, just like vanilla banners
 
+## Mob Head Tweaks
+
+* Candles can be placed ontop of mob heads
+* Mob heads can be stacked ontop of eachother
+* Changed the default skull sound to be the same as the bone block one
+
 ## Adventurer Maps
 
 * Cartographers can now sell Adventurer Maps on their second trade
