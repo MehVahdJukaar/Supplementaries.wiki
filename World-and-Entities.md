@@ -4,6 +4,13 @@
 * Way signs can come with up to two sign posts, each of which will point to the nearest villages
 * Additionally they can also point to some other modded "manmade" structures
 
+## Cave Urns
+
+* Small patches of urns will now spawn when deep enough undeground
+* When broken urns will drop an assortment of various loot, most commonly including ash and bones or a few ores but it can rarely include very good loot such as bombs, emeralds, or enchanted armor pieces
+* Loot quality is affected by fortune so be sure to smash them with your fortune pick!
+
+
 ## Wild Flax
 
 * Flax can rarely spawn in its wild form along bodies of water in desert and arid biomes
