@@ -26,6 +26,7 @@
 ## Turn Table
 
 * Can change the orientation of the block that it's facing
+* Can rotate many special blocks too like stairs on their horizontal axis
 * Once powered it will initiate a rotation action which will take time depending on the signal strength it is receiving. 
 The rotation action will continue regardless if the block is powered or not and it's indicated by a red light on the block itself
 * If given a short pulse it will only perform one rotation
