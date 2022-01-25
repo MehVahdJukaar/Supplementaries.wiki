@@ -85,7 +85,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Once it's connected to a _fluid containing block_ behind it can pour those fluids in any possible fluid container block below it. This will only be possible in 250mb increment
 * _Fluid containing blocks_ include: Waterlogged blocks, Fluid tanks, Jars & goblets, Cauldrons (compatible with inspirations one too), special blocks like pancakes, tipped spikes, beehives and some modded ones like sappy logs or honey pots
 * Faucets that have a liquid behind them can solidify concrete blocks below them
-* If connected to a fluid and opened, one can click on its sprout opening with a bottle or empty hand to directly interact with the fluid source (in other words drinking from it)
+* Can dump fluids in sponges effectively voiding them. The same can already be done with lava cauldrons making them ideal "trash can" solutions
 
 ## Magma Cream Block
 
