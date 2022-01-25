@@ -24,6 +24,13 @@
 * Can be crafted from existing banners and come in all colors
 * Can be lowered and raised if placed on top a pole made with placeable sticks
 
+## Present
+
+* A container block which can hold 1 item stack
+* When interacting with its gui you can choose a player to which it will be adressed to as well as a small description
+* Once packed only you and the recipient will be able to open it and access its content
+* Comes in 16 + 1 colors
+
 ## Ash
 
 * When a block is burned by fire it will have a change to create one of more ash layer, depending in its flammability
