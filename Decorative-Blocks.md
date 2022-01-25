@@ -209,6 +209,6 @@
 
 ## New Building Blocks
 
-* New Blocks: Blackstone Tiles & Lantern, Stone Tiles & Lantern, Deepslate Lantern, Endstone Lanter, Checker Block
+* New Blocks: Blackstone Tiles & Lantern, Stone Tiles & Lantern, Deepslate Lantern, Endstone Lanter, Checker Block, Ash Bricks
 * Just some simple building blocks that I felt were missing. Oddly enough that's all. Crazy I know xD
 
