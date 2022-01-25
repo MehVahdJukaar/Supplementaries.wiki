@@ -56,8 +56,8 @@
 * Spikes that will slow and damage all the mobs that walk in them
 * If quark or create are installed they can be pushed with pistons or contraptions and will deal extra damage if they hit something while extending
 * Can be infused with lingering potions. To do so either craft them, click on them or pour the potion using a faucet
-* Tipped spikes can hold 16 potion charges
-* Each charged will only be consumed when an entity that does not have the potion effect applied walk on them
+* By default they can only accept negative lingering potions and have infinite charge.
+* You can however enable an alternative mode in the configs which allows them to have 16 changes and accept any potion. Charges will only be depleted when an entity that does not have that potion effect walks over them
 
 ## Planter
 
