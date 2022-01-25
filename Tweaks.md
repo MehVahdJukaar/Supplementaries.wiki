@@ -87,5 +87,6 @@
 * Crossbows loaded with tipped arrows will have their arrow tip texture change color accordingly
 * Brewing stand potion texture will now change color depending on the contained potion in each slot
 * Added right click action to the clock item which will function just like clicking on a clock block
+* Axes can be used in dispensers to strip or scrape blocks
 * You can... catch Taters in a jar?? 0.0
 
