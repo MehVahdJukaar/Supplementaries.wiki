@@ -215,6 +215,7 @@
 * Just like cages it can store and capture small mobs. The whitelist is different though
 * Jars can store up to 12 bottles (or 3k mb) of fluids. This follows the same logic that goblets use. Refer to that section for more information
 * If enabled in the configs, one can drink directly from jars, both in item and block form
+* Note that the entire fluid system used by jars is extremely customizable and data driven. This means you can add custom fluids using datapacks!
 
 ## New Building Blocks
 
