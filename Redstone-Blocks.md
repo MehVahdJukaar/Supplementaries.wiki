@@ -55,6 +55,10 @@ The rotation action will continue regardless if the block is powered or not and 
 * Like all clocks does not work in the nether
 * Clicking on it will display the current time as a status message
 
+## Dispenser Minecraft
+
+* Exactly what it sounds like!
+
 ## Bellows
 
 * When powered will push air infront of it with frequency that is proportional to its redstone power. All the effects here described are affected by this
