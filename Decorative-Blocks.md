@@ -152,13 +152,13 @@
 ## Sconce, Candelabras and Candle Holders
 
 * Decorative items that are meant to provide an alternative to torches
-* Can be lit with flint and still, fire charges, fire arrows or placeable gunpowder
+* Can be lit with flint and still, fire charges, fi re arrows or placeable gunpowder
 * Can be unilt by waterlogging or by using a water splash potion
 * Won't break when waterlogged
 
 ## Sign Posts
 
-* Up to two of them can be placed on any fence
+* Up to two of them can be placed on any fence or placed stick
 * Their orientation depends on the way the player faces when placing them
 * Their direction is always set but it can be reversed by shift clicking one
 * Click on one with a compass to make it point toward the pointer position (either the world spawn or lodestone position)
@@ -185,7 +185,7 @@
 ## Sack
 
 * Acts as an early game shulker box with 9 slots
-* Sacks are heavy and when carrying more than 2 the player will be slowed down
+* Sacks are heavy and when carrying more than 2 the player will have the overencumbered effect applied
 * Is a gravity block and will deal damage when it falls on an entity. Damage is less than an anvil but grater than sand
 * Its slots and properties are configurable in the configs
 * Can be interacted with similar to a bundle
