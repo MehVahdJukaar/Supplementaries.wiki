@@ -94,5 +94,6 @@
 * Brewing stand potion texture will now change color depending on the contained potion in each slot
 * Added right click action to the clock item which will function just like clicking on a clock block
 * Axes can be used in dispensers to strip or scrape blocks
+* Dispensers can now fire enderpearls
 * You can... catch Taters in a jar?? 0.0
 
