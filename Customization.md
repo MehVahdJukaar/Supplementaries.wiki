@@ -104,7 +104,8 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 ### Flute Songs
 * This folder contains all the songs that will be added to the flute song list
 * To add new ones I advise against doing it manually and instead you can register your noteblocks contraptions ingame using the `/supplementaries record` command
-* To do so just type `/supplementaries record start`. This one can also be followed by an instrument list to limit the recording to said instruments. * Once the song has player just type `/supplementaries record stop [name]` where `[name]` is the file name you want to save it to. Here you also have an optional parameter to speed it up by a certain amount. 
+* To do so just type `/supplementaries record start`. This one can also be followed by an instrument list to limit the recording to said instruments.
+* Once the song has player just type `/supplementaries record stop [name]` where `[name]` is the file name you want to save it to. Here you also have an optional parameter to speed it up by a certain amount. 
 * The recorded song will be saved into your `/recorded_songs` folder in your minecraft installation directory. You can also immediately preview it by playing a flute: after the command is player they will only play that specific song but only until your reload your game.
 * You can now open that file and edit the "weight" parameter which determines the frequency of that song when being selected by a flute
 * Now the only thing left to do is to take that file and add it to the `/flute_songs` folder in your datapack
