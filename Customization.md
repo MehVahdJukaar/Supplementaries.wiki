@@ -53,5 +53,52 @@ The mod is highly configurable and includes many ways to customize it. Here is e
    }
  }
 ```
-* You will also have to provide a texture for it to use. This can be added in your resource pack under supplementaries/textures/map/[id], where id is the  id path that you previously used (in this example would be `tnt`)
+* You will also have to provide a texture for it to use. This can be added in your resource pack under `supplementaries/textures/map/[id].png`, where id is the  id path that you previously used (in this example would be `tnt`)
 * Once this is done clicking with a map on a tnt block will place that marker on it
+
+### Soft Fluids
+* Soft fluids is the internal data system used by Jars and Goblets
+* These differ from standard Forge Fluids as they never have a block form, aren't registered to the fluid registry and instead provide a system that is simpler and more focused on item interactions.
+* They are specifically designed to work well with bottles and bowls as well as allowing each fluid to inherit the food properties of said items
+* As such the base unit measure they use is 1 bottle as opposed to one bucket. This equals to 250MB in terms of forge fluids.
+* Some of their properties are:
+- `containers`: a list of items that contain and can provide this liquid. Each entry contains a filled and an empty item as well as the container capacity and can also include its fill and empty sound
+- `equivalent_fluids`: a list of equivalent forge fluids into which this will be converted when being passed through faucets to a forge tank or pipe
+- `food`: description of the item from which it should inherit the food properties. Food divider determines how much the stats gained from said item will be divided when drinking one unit of fluid.
+* Take a look at the built-in pack for more examples
+* Here is an example of a possible fluid one might add to add support for one of their bottle "my_mod:my_bottle"
+```
+{
+  "id": "my_mod:my_soft_fluid",
+  "containers": [
+    {
+      "filled": [
+        "my_mod:my_bottle"
+      ],
+      "empty": "minecraft:glass_bottle",
+      "capacity": 1
+    },
+    {
+      "filled": [
+        "my_mod:my_bucket"
+      ],
+      "empty": "minecraft:bucket",
+      "capacity": 4
+    }
+  ],
+  "equivalent_fluids": [
+    "minecraft:lava"
+  ],
+  "flowing_texture": "minecraft:blocks/lava_flowing",
+  "still_texture": "minecraft:blocks:blocks/lava_still",
+  "food": {
+    "divider": 1,
+    "item": "minecraft:honey_bottle"
+  },
+  "luminosity": 7,
+  "tint_method": "no_tint",
+  "translation_key": "fluid.my_mod.my_soft_fluid"
+}
+```
+
+
