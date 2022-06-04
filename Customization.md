@@ -44,12 +44,14 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * Additionally you can add a block predicate to specify which block that marker belongs to
 * If you for example would want to add a to TNT blocks you would add something like this:
 
-``` {
+``` 
+{
    "id": "supplementaries:tnt",
    "target_block": {
      "block": "minecraft:tnt",
      "predicate_type": "minecraft:block_match"
    }
- }```
+ }
+```
 * You will also have to provide a texture for it to use. This can be added in your resource pack under supplementaries/textures/map/[id], where id is the  id path that you previously used (in this example would be `tnt`)
 * Once this is done clicking with a map on a tnt block will place that marker on it
