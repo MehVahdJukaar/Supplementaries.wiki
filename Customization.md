@@ -43,6 +43,10 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * To do so simply add a simple json file that contains a resource location id in the `map_markers` folder.
 * Additionally you can add a block predicate to specify which block that marker belongs to
 * If you for example would want to add a to TNT blocks you would add something like this:
+`a
+b
+b
+d`
 > {
 >   "id": "supplementaries:tnt",
 >   "target_block": {
