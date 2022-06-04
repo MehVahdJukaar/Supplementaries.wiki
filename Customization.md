@@ -21,9 +21,10 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 # Datapack
 
 * The other way to configure things will be using datapacks. These two are not exclusive and should usually be used together since they both offer control over different aspects of the mod. This goes for all mods and even the base game.
-* If you aren't familiar datapacks are a way of exposing ingame internals through an easy to use interface that allows players to change many aspects of the game through simple text (.json) files. Datapacks are the server side equivalent of resource packs
+* If you aren't familiar datapacks are a powerful Vanilla tool are a way of exposing in-game internals through an easy to use interface that allows players to change many aspects of the game through simple text (.json) files. Datapacks are the server side equivalent of resource packs
 * Making simple datapacks is very easy and if you have never done it there are many tutorials online but in short it's just a matter of creating a folder and fill it up with text files in the right location.
-* To view the base mod builtin datapack simply open the mod jar with win rar and navigate do that data folder. You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
+* To view the base mod builtin datapack simply open the mod jar with WinRar and navigate do that data folder. You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
+* Here I'll point out the most important data entries that you might want to use to make a datapack for the mod. Note that there are many more
 
 ### Tags
 * The mod contains many tags that control alot of its features.
@@ -33,4 +34,20 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 - `cage_catchable` and `jar_catchable` : determines which mob can go in cages and jars
 - `eats_fodder` : a list of animals that will feed on fodder
 - `has_way_sign` and `way_sign_destinations` : biomes that can spawn way signs and structures that they point too. Edit these to disable way sign from spawning
+
+### Recipes and Loot Tables
+* This one is obvious but if you've never seen them before just letting you know that recipes and loot tables (from any mod) can be added and configured with datapacks
+
+### Map Markers
+* This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
+* To do so simply add a simple json file that contains a resource location id in the map_markers folder.
+* Additionally you can add a block predicate to specify which block that marker belongs to
+* If you for example would want to add a to TNT blocks you would add something like this:
+`{`
+  `"id": "supplementaries:tnt",`
+  `"target_block": {`
+    `"block": "minecraft:tnt",`
+    `"predicate_type": "minecraft:block_match"`
+  `}`
+`}`
 
