@@ -9,7 +9,7 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 ###  Client Configs
 * Client contains settings that are client only and mainly related to visuals
 
-##] Common Configs
+### Common Configs
 * Common contains most of the logic used by the mod and includes many optional features that are off by default like for example colored blackbords or xp bottling
 * Registry is used to turn off single blocks and items rather than features
 * To edit these you can either do it manually with a text editor or install the mod Configured to do it from the ingame menu
