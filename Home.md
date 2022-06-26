@@ -10,6 +10,7 @@
 * [Tools, Foods and Items](https://github.com/MehVahdJukaar/Supplementaries/wiki/Tools,-Foods-and-Items)
 * [Tweaks](https://github.com/MehVahdJukaar/Supplementaries/wiki/Tweaks)
 * [World and Entities](https://github.com/MehVahdJukaar/Supplementaries/wiki/World-and-Entities)
+* [Customisation](https://github.com/MehVahdJukaar/Supplementaries/wiki/Customization)
 
 ### Configs
 
