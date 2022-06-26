@@ -12,7 +12,7 @@
 * Can be bound to a specific pet (or horse) by clicking it on the animal in question
 * A bounded flute will only call the pet that it was bound to
 * When used will play a random song from a selected list
-* Extra songs can be easily recorded with the /supplementaries record command and can be added with a datapack
+* Extra songs can be easily recorded with the /supplementaries record command and can be added with a datapack. Check out the Customisation section for more info
 
 ## Wrench
 
