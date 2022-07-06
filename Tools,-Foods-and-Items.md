@@ -14,6 +14,10 @@
 * When used will play a random song from a selected list
 * Extra songs can be easily recorded with the /supplementaries record command and can be added with a datapack. Check out the Customisation section for more info
 
+## Stasis Enchantment
+* Rarely found in end cities
+* Can be applied to slingshots and bubble blowers
+
 ## Wrench
 
 * Wrenches are a handy tool which can be used to rotate any kind of rotateable block
