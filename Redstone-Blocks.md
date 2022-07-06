@@ -55,7 +55,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Like all clocks does not work in the nether
 * Clicking on it will display the current time as a status message
 
-## Dispenser Minecraft
+## Dispenser Minecart
 
 * Exactly what it sounds like!
 
