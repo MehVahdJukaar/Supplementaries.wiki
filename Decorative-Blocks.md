@@ -93,6 +93,7 @@
 * Framed blocks come in 3 shapes: Braces, Cross Braces and Frames
 * Each of them can visually hold any solid block inside. This allows to make every block into a framed one. To do so simply click on it with said block
 * An option to frame any block when clicking on it with this item is available in the configs
+* Using an axe on a framed block will break the frame but not the block contained inside
 
 ## Daub and Wattle & Daub
 
