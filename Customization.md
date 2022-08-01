@@ -39,9 +39,25 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 ### Recipes and Loot Tables
 * This one is obvious but if you've never seen them before just letting you know that recipes and loot tables (from any mod) can be added and configured with datapacks
 
+### Custom Structure Maps Trades
+* Located in `data/structure_maps` folder, these json allow you to define custom villager trades that lead to specific structures
+* Here is an example json. Only the first parameter is needed as the others are optional and will default to reasonable values
+* The `MapMarker` parameter represend an id of a registered Map Marker, either vanilla or custom. See below
+``` 
+{
+  "structure": "minecraft:village", //only this is needed, rest is optional
+  "color": "0xff00ffff",
+  "mapName": "aaaa",
+  "villagerLevel": 1,
+  "minPrice": 7,
+  "maxPrice": 13,
+  "mapMarker": "supplementaries:nether_portal"
+}
+``` 
+
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
-* To do so simply add a simple json file that contains a resource location id in the `map_markers` folder.
+* To do so simply add a simple json file that contains a resource location id in the `data/moonlight/map_markers` folder.
 * Additionally you can add a block predicate to specify which block that marker belongs to
 * If you for example would want to add a to TNT blocks you would add something like this:
 
