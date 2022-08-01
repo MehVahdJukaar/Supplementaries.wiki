@@ -45,13 +45,13 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * The `MapMarker` parameter represend an id of a registered Map Marker, either vanilla or custom. See below
 ``` 
 {
-  "structure": "minecraft:village", //only this is needed, rest is optional
+  "structure": "minecraft:igloo",
   "color": "0xff00ffff",
-  "mapName": "aaaa",
+  "mapName": "My Custom Map",
   "villagerLevel": 1,
   "minPrice": 7,
-  "maxPrice": 13,
-  "mapMarker": "supplementaries:nether_portal"
+  "maxPrice": 69,
+  "mapMarker": "supplementaries:igloo"
 }
 ``` 
 
