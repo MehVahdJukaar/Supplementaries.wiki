@@ -9,6 +9,19 @@
 * Acts as a form of upgraded redstone in solid block form. 
 * Pretty intuitive to use, you just power one and it will power its adjacent cogs, up to 14 blocks away, just like with redstone dust. The real use for this is to be able to make compact vertical redstone signaling.
 
+## Crystal Display
+
+* When powered displays a number or a symbol depending on what the received signal strength
+* Has emissive textures
+
+# Relayer
+
+* Observer like block whose purpose is to copy whatever signal it has in front to its back
+* Also works with indirect power when it faces a redstone wire
+* Useful to reliably transmit analog power without dispersion
+* A signal takes 1 game tick to travel through a relayer
+* Useful to power an array of Crystal Displays or other suck blocks
+
 ## Spring Launcher 
 
 * When activated it extends like a piston and will propel any entities that lie ontop of it in the direction it's moving, twice as far as the vanilla piston-slime block setup. 
