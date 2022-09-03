@@ -43,6 +43,10 @@
 * Makes entities that walk on it "slip"
 * Can be placed next to a wet sponge which is in contact with a bellow to make the setup emit bubble particles
 
+## Sugar Cube
+
+* Dissolves into particles when it touches water
+
 ## Notice Board
 
 * Can hold and display either a written book, a map or a banner pattern
