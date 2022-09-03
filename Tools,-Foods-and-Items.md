@@ -6,6 +6,15 @@
 * Stasis is a new enchantment just for slingshot and can be found in end cities
 * A Slingshot enchanted with Stasis will be able to shoot in a straight line without being affected by gravity and will additionally gain a white block outline that will indicate where the projectile will land
 
+## Quiver
+
+* Skeletons can rarely spawn with it in higher difficulties. They will shoot random tipped arrows and can drop the item
+* Another way to obtain it is through mansion or dungeon chests
+* Its main use is to quickly switch between arrows. To do so use the item and it will open an ingame GUI
+* Player wont be slowed while using the item and can cycle through selected arrows with mouse movement, arrow keys, number keys or scroll wheel
+* Alternatively shift right click also cycles through selected arrows without opening a GUI
+* Can hold up to 7 stacks of different arrows
+
 ## Flute
 
 * Can be played to summon nearby non sitting owned pets to the player
