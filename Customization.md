@@ -126,3 +126,6 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * The recorded song will be saved into your `/recorded_songs` folder in your minecraft installation directory. You can also immediately preview it by playing a flute: after the command is player they will only play that specific song but only until your reload your game.
 * You can now open that file and edit the "weight" parameter which determines the frequency of that song when being selected by a flute
 * Now the only thing left to do is to take that file and add it to the `/flute_songs` folder in your datapack
+
+### Captured Mobs Properties
+* This folder contains information on how various mobs should be treated when captured by cages and jars
