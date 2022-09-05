@@ -129,3 +129,11 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 
 ### Captured Mobs Properties
 * This folder contains information on how various mobs should be treated when captured by cages and jars
+* Here is what each parameter means. Note that only the first 3 here are needed, the rest is optional.
+* `owners`, a list of mob ids that this json should be applied to. Can contain ones that aren't installed too
+* `width_increment` and `height_increment`, used to virtually "increase" a mob hitbox when inside a container. This will make them render smaller. Useful for mobs whose hitbox does not match their model like a chicken for example whose head is way proud of their collision box.
+* `light_level`, light emitted by containers that contain this mob
+* `allowed_in` this is an alternative way to whitelist mobs inside a container. I still suggest using tags instead
+* `fish_index` if this valued is non zero it the mob will render as a 2d fish and this value will be used as its texture index on the "fishies" texture file
+* `animation` this can be either `none`, `land`, `air`, `floating`, or `builtin` and is used to apply a simple animation to the mob. Builtin is used for hardcoded ones like slime, land or air forces the mob to render on the ground even if it's a fliying mob or in the air and floating makes the mob float up and down.
+* `tick_mode` this is experimental and might cause issues. Allows mobs to tick inside containers. Can be either `none`, `client`, `server`, `both`
