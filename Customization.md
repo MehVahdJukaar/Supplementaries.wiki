@@ -140,3 +140,26 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * `force_fluid`, used for fish like mobs, will force a fluid to render alongside the mob. Should match what's inside their bucket.
 * `loot`, contains a set of `loot_table` and `chance`. These will be used to access a loot table at that location and roll it each tick with the specified chance
 * Below is an example json
+```
+{
+  "owners": [
+    "ecologics:firefly"
+  ],
+  "animation": "floating",
+  "width_increment": 0.0,
+  "height_increment": 0.0,
+  "light_level": 9,
+  "force_fluid": "minecraft:honey",
+  "loot": {
+    "loot_table": "test:my_table",
+    "chance": 0.01
+  },
+  "allowed_in":{
+    "jar": {
+      "allow":true,
+      "only_baby": false
+    }
+  }
+  "tick_mode": "client"
+}
+```
