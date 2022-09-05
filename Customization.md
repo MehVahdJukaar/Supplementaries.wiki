@@ -137,3 +137,6 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * `fish_index` if this valued is non zero it the mob will render as a 2d fish and this value will be used as its texture index on the "fishies" texture file
 * `animation` this can be either `none`, `land`, `air`, `floating`, or `builtin` and is used to apply a simple animation to the mob. Builtin is used for hardcoded ones like slime, land or air forces the mob to render on the ground even if it's a fliying mob or in the air and floating makes the mob float up and down.
 * `tick_mode` this is experimental and might cause issues. Allows mobs to tick inside containers. Can be either `none`, `client`, `server`, `both`
+* `force_fluid`, used for fish like mobs, will force a fluid to render alongside the mob. Should match what's inside their bucket.
+* `loot`, contains a set of `loot_table` and `chance`. These will be used to access a loot table at that location and roll it each tick with the specified chance
+* Below is an example json
