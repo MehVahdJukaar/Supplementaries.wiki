@@ -52,6 +52,13 @@
 * Banners can be placed on the bottom of a block
 * They can also be attached directly to horizontally placed ropes
 
+## Quiver Skeletons
+
+* Skeletons can now rarely spawn equipped with quiver.
+* This depends on difficulty similar to enchanted armor on them so you will not see them on easy or peaceful and only after a while on normal
+* Skeletons with quivers are able to shoot a variety of random tipped arrows. This also applies to strays which will still also apply slowness ontop.
+* When killed they have a high chance to drop their quiver complete with its content. This is one of 2 ways to obtain a quiver
+
 ## Bell Chain Ringing
 
 * One can now interact with a set of chains or ropes attached to the bottom of a bell. Doing so will ring the bell itself
