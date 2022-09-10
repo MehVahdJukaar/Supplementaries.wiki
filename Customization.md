@@ -24,7 +24,7 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * The other way to configure things will be using datapacks. These two are not exclusive and should usually be used together since they both offer control over different aspects of the mod. This goes for all mods and even the base game.
 * If you aren't familiar datapacks are a powerful Vanilla tool are a way of exposing in-game internals through an easy to use interface that allows players to change many aspects of the game through simple text (.json) files. Datapacks are the server side equivalent of resource packs
 * Making simple datapacks is very easy and if you have never done it there are many tutorials online but in short it's just a matter of creating a folder and fill it up with text files in the right location.
-* To view the base mod builtin datapack simply open the mod jar with WinRar and navigate do that data folder. You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
+* To view the base mod builtin datapack simply open the mod jar with WinRar or check out the code [here](https://github.com/MehVahdJukaar/Supplementaries/tree/master/common/src/main/resources/data) and navigate do that data folder. You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
 * Here I'll point out the most important data entries that you might want to use to make a datapack for the mod. Note that there are many more
 
 ### Tags
