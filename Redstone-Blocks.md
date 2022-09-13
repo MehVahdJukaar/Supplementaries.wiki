@@ -20,7 +20,7 @@
 * Also works with indirect power when it faces a redstone wire
 * Useful to reliably transmit analog power without dispersion
 * A signal takes 1 game tick to travel through a relayer
-* Useful to power an array of Crystal Displays or other suck blocks
+* Useful to power an array of Crystal Displays or other similar blocks as multiple relayer chains can be stacked next to eachother without interfering
 
 ## Spring Launcher 
 
