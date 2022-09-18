@@ -7,6 +7,14 @@
 * Will also spin once powered by redstone
 * Can give off a comparator output that depends on the current face. Useful for activation mechanisms
 
+## Candle Holders
+
+* Can be placed on walls, floors and ceilings
+* Can be stacked up to 4 to create candelabras and chandeliers
+* Give off a bit more light that candles making them viable light sources
+* Like sconces can be lit up and extinguished in many ways like with fire charges, flaming arrows, gunpowder or shovels to name a few
+* come in 17 colors
+
 ## Pedestal
 
 * When stacked vertically will visually connect
