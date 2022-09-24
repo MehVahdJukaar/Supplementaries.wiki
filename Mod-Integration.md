@@ -35,5 +35,18 @@ Also to note most integration features were made for forge mods. While they migh
 
 ## Direct Integration and new features
 
-
-Here we will focus on major features for direct integration features while leaving out all the lesser beforementioned minor ones which are mainly
+* Roped and Stick-Logged Tomato vines blocks from Farmers Delight. This allows for the base tomato vine block to grow onto placed sticks or ropes. The rope-logged block will maintain both the tomato properties and the underlying block ones. Sticks can now also be placed on the first stage of a tomato vine directly onto farmland
+* Custom Configured mod menu, a slightly edited mod menu provided by the configured mod which just has some extra icons and eyecandies
+* Custom Cloth Config and YACL mod menu, same story as with configured one but to a lesser extent
+* Quark Tater in a Jar. Do I need to say more?
+* Flan mod compat which prevents certain items such as slingshots to bypass Flan server protection
+* Decorative Blocks roped chandelier, simply a chandelier block that has a rope attached when placed below a rope.
+* Map atlas support for custom map markers which can be toggled by using an atlas directly onto a map marker-providing block or cleared with a cauldron
+* Spiky bombs, a bomb made out of lead intended to be used with Oreganized mod
+* Lead and Silver doors, trapdoors and lanterns. These will be enabled when a mod that adds such ingots is installed such as Oreganized
+* Create and Quark piston movement behavior for tipped spikes, allowing them to deal damage when pushed by a piston
+* Create movement behavior for hourglasses which allows an hourglass to be properly rotated by a create contraption
+* Flywheel instance renderer for bellows. This is simply taking advantage of flywheel super fast instance renderer to drastically speed up bellows renderers
+* Quark custom tooltips for Sacks and Safes
+* Tooltip for Blackboards that has the same style as Quark map one
+* Computer Craft Tweaked Peripheral for Speaker Block
