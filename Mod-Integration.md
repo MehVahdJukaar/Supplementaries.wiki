@@ -19,6 +19,14 @@ Also to note most integration features were made for forge mods. While they migh
 * Special Wall lantern textures for some mods that add lanterns made of different metals like BYG ones. Note that users can easily add onto these
 * Pancake syrups, some tags that allow some modded items such as chocolate or maple syrup being poured (directly or with a faucet) over pancakes
 * Way Signs destinations tags which already include quite a list of modded structure such as valhelsia structures's castle or some other mods "man-made-looking" structures
+* Curios support for keys
+* Serene season support for crops which use their seasonal tags
+* Combat Overhaul support for wrenches which can use a weapon animation as they are such
+* Throwable bricks tags for many weird modded bricks
+* Flint and Steel tags for many weird modded flint and steel like items so they can be used to light up the mod lightable blocks
+* Support for some "lightable blocks" from other mods (like decorative blocks brazier) allowing them to be lit up by gunpowder trails
+* Cookie tags for cookies in a jar. The list of supported items here is huge
+* Tags for blocks that can be ticked by a bellow. This already include quite some furnace like modded blocks like tconstruct smeltery
 
 
 
