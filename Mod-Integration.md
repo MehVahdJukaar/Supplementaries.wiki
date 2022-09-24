@@ -1,5 +1,5 @@
 The mod includes a bunch of compatibility and direct integration with other mods.
-This includes basic things such as tags, which for example allow for some other mods mobs and items to interact with the mod features such as tags for mobs catchable by jars or ropes that can be shot by rope arrows but also more direct additions to those mods which will be enabled only when such mod is present.
+
 Note that this list here will probably be quite incomplete. I have added quite a bunch of this stuff without keeping track of it
 Also to note most integration features were made for forge mods. While they might work on fabric this is not guaranteed (also because mod in question might not be on fabric)
 
