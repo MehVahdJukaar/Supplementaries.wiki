@@ -1,10 +1,28 @@
 The mod includes a bunch of compatibility and direct integration with other mods.
 This includes basic things such as tags, which for example allow for some other mods mobs and items to interact with the mod features such as tags for mobs catchable by jars or ropes that can be shot by rope arrows but also more direct additions to those mods which will be enabled only when such mod is present.
+Note that this list here will probably be quite incomplete. I have added quite a bunch of this stuff without keeping track of it
+Also to note most integration features were made for forge mods. While they might work on fabric this is not guaranteed (also because mod in question might not be on fabric)
 
 ## Indirect Integration
 * Cage and jar catchable tags which allow many other mods to be captured in those items
 * Fluid support for many modded bottles and soups which can be filled in jars and goblets
 * Full support for all modded banner patterns for flags. This works out of the box and already includes many custom textures for many popular mods' banner patterns
+* Rope tags for many modded ropes and chains. This allows them to be accepted by pulleys and rope arrows
+* Support for many special potted pants for flower boxes. This mainly includes extra flower potted plants from quark (things like wheat and carrots for example)
+* Modded soap recipes. Many soap recipes have been added allowing one to clean some colored modded items
+* Ropelogging tags. These allow ropes to be wrapped around many modded post-like blocks such as decorative blocks' palisades or valhelsia structures' posts
+* Cauldron tags which allow faucets to better visually connect to some cauldron like modded blocks. They also allow such blocks to be used as a bucket when being pulled up by a rope allowing for some interesting wells with blocks like farmers delight's basket
+* Flute pet tags which add support for many weird pet animals allowing them to be bound to a flute
+* Fodder tags for farm animals that can feed and breed by eating fodder
+* Un-Rotateable tags which blacklist some weird modded blocks from being rotated by a wrench
+* Wall Lantern support form mods that dont extend the lantern class. This applies to Twigs and Skinned Lanterns
+* Special Wall lantern textures for some mods that add lanterns made of different metals like BYG ones. Note that users can easily add onto these
+* Pancake syrups, some tags that allow some modded items such as chocolate or maple syrup being poured (directly or with a faucet) over pancakes
+* Way Signs destinations tags which already include quite a list of modded structure such as valhelsia structures's castle or some other mods "man-made-looking" structures
+
+
+
+## Direct Integration and new features
 
 
 Here we will focus on major features for direct integration features while leaving out all the lesser beforementioned minor ones which are mainly
