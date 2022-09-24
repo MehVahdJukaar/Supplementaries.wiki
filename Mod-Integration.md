@@ -29,6 +29,7 @@ Also to note most integration features were made for forge mods. While they migh
 * Support for some "lightable blocks" from other mods (like decorative blocks brazier) allowing them to be lit up by gunpowder trails
 * Cookie tags for cookies in a jar. The list of supported items here is huge
 * Tags for blocks that can be ticked by a bellow. This already include quite some furnace like modded blocks like tconstruct smeltery
+* Hourglass sands support for many weird modded powder-like items
 
 
 
