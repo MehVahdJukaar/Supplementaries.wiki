@@ -1,5 +1,7 @@
 The mod includes a bunch of compatibility and direct integration with other mods.
 
+These additions can be divided in 2 main sections. The first includes indirect integration done with tags, usually to allow some special modded items to have a shared behavior with the mod features. The second includes more heavy features that usually reference the other mods code directly, often even registering new blocks
+
 Note that this list here will probably be quite incomplete. I have added quite a bunch of this stuff without keeping track of it
 Also to note most integration features were made for forge mods. While they might work on fabric this is not guaranteed (also because mod in question might not be on fabric)
 
