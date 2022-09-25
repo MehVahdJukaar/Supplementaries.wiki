@@ -9,6 +9,7 @@
 ## Quiver
 
 * Skeletons can rarely spawn with it in higher difficulties. They will shoot random tipped arrows and can drop the item
+* You can add arrows to a quiver by clicking a stack onto one in your inventoy just like with a bundle
 * Another way to obtain it is through mansion or dungeon chests
 * Its main use is to quickly switch between arrows. To do so use the item and it will open an ingame GUI
 * Player wont be slowed while using the item and can cycle through selected arrows with mouse movement, arrow keys, number keys or scroll wheel
