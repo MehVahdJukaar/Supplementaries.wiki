@@ -97,7 +97,8 @@
 * Will keep its drawing when broken. 
 * The current drawing can be previewed using the item tool tip
 * Blackboards can be duplicated just like banners
-* Can be cleared by using a sponge on them
+* Can be cleared by using a wet sponge or soap
+* Can accept glow ink
 * Colored blackboards can be enabled in the configs
 
 ## Framed Blocks
