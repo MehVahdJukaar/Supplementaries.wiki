@@ -21,7 +21,7 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 
 # Texture Pack
 
-* As with any other mod you can change the mod textures and models with a texture pack. Here are listed a couple of things you can also do that might not seem obvious:
+As with any other mod you can change the mod textures and models with a texture pack. Here are listed a couple of things you can also do that might not seem obvious:
 
 - Add new Soft Fluid textures in the /soft_fluid folder to then use for your custom fluids definitions that you can add with datapacks
 - Add custom models for Wall Lanterns for any of your modded lanterns so that their wall stand will look just like you want. To do so you will simply have to add a model json file and a texture file in your resource pack `/blocks/wall_lanterns` folder. Note that the path of your model json has to match the id of the lantern you want to apply this model for so for example `byg:criptic_lantern` would be in `/blocks/wall_lanterns/byg/criptic_lantern.json`
