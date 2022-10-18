@@ -19,6 +19,14 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * Registry is used to turn off single blocks and items rather than features
 
 
+# Texture Pack
+
+* As with any other mod you can change the mod textures and models with a texture pack. Here are listed a couple of things you can also do that might not seem obvious:
+
+- Add new Soft Fluid textures in the /soft_fluid folder to then use for your custom fluids definitions that you can add with datapacks
+- Add custom models for Wall Lanterns for any of your modded lanterns so that their wall stand will look just like you want. To do so you will simply have to add a model json file and a texture file in your resource pack `/blocks/wall_lanterns` folder. Note that the path of your model json has to match the id of the lantern you want to apply this model for so for example `byg:criptic_lantern` would be in `/blocks/wall_lanterns/byg/criptic_lantern.json`
+- Add custom globe colors. To do so head to the `/entity/globes/palettes` folder and there you'll be able to add a single palette file for each dimension of your choice (using the dimension id for their file name, replacing ":" with ".". Note that the amount of colors they contain must follow the same order and have the same length
+
 # Datapack
 
 * The other way to configure things will be using datapacks. These two are not exclusive and should usually be used together since they both offer control over different aspects of the mod. This goes for all mods and even the base game.
