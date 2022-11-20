@@ -95,6 +95,8 @@
 * Shulker Shells can be worn in the head slot
 * Flower pots can how be hanged from the ceiling
 * Notch apples can now be... unenchanted??
+* You can add item lore by crafting a name tag with any item
+* Banner pattern items have a tooltip preview
 * Vines can be placed below campfires
 * Added a /roll command to roll a random dice
 * Crossbows loaded with tipped arrows will have their arrow tip texture change color accordingly
