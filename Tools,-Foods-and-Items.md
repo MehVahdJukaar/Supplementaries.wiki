@@ -14,6 +14,7 @@
 * Its main use is to quickly switch between arrows. To do so use the item and it will open an ingame GUI
 * Player wont be slowed while using the item and can cycle through selected arrows with mouse movement, arrow keys, number keys or scroll wheel
 * Alternatively shift right click also cycles through selected arrows without opening a GUI
+* Alternatively you can access it using a keybind
 * Can hold up to 7 stacks of different arrows
 
 ## Flute
