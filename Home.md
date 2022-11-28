@@ -22,4 +22,5 @@
 * `supplementaries-registry.toml` for disabling and enabling entire features and blocks
 * Be sure to check them out since many optional features are included in them. As an example you can enable colored blackboards
 * Finally many other aspect of the mod (like cage whitelists) are controlled via tags so you can edit those too using a datapack
+* Refer to the configurization section for more detailed info
 
