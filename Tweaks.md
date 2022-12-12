@@ -64,6 +64,12 @@
 * One can now interact with a set of chains or ropes attached to the bottom of a bell. Doing so will ring the bell itself
 * Bells will also visually connect to those chains and ropes. Currently Doesn't work with Flywheel installed
 
+## Enderman head
+* Will open it's mouth and emit a redstone signal when being stared at
+* Signal strength depends on how long you look at it
+* Drops like other heads
+* Can't be stacked or have candles on it
+
 ## Throwable Bricks
 
 * Introducing _vandalism_ in Minecraft! Throw bricks at your foes
@@ -99,6 +105,7 @@
 * Banner pattern items have a tooltip preview
 * Vines can be placed below campfires
 * Added a /roll command to roll a random dice
+* Wearing a mob head will have a custom shader effect
 * Crossbows loaded with tipped arrows will have their arrow tip texture change color accordingly
 * Brewing stand potion texture will now change color depending on the contained potion in each slot
 * Added right click action to the clock item which will function just like clicking on a clock block
