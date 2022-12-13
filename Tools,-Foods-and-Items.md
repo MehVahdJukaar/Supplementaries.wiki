@@ -15,6 +15,7 @@
 * Player wont be slowed while using the item and can cycle through selected arrows with mouse movement, arrow keys, number keys or scroll wheel
 * Alternatively shift right click also cycles through selected arrows without opening a GUI
 * Alternatively you can access it using a keybind
+* Can also be placed in a curio slot
 * Can hold up to 7 stacks of different arrows
 
 ## Flute
