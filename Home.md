@@ -24,3 +24,5 @@
 * Finally many other aspect of the mod (like cage whitelists) are controlled via tags so you can edit those too using a datapack
 * Refer to the [Customization](https://github.com/MehVahdJukaar/Supplementaries/wiki/Customization) section for more detailed info
 
+Note that this Wiki is contains information relevant to the latest mod Forge version. This means that you'll find newer features not present on older versions while for fabric latest version some small features here and there might be missing or worse
+
