@@ -148,6 +148,7 @@
 * The opposite is also true and can be achieved by shift clicking a rope with an empty hand. This will pull up the last attached block. Useful for wells
 * Ropes can be placed and will dynamically wrap themselves against many fence like blocks such as walls, beams and posts. This includes many many mods that also add horizontal facing ones like Quark's posts
 * Falling down ropes will not slow you down but still prevent fall damange. A cool sound will also play
+* Can burn really fast similar to gunpowder
 * Can spawn in mineshafts in a rare new elevator piece
 
 
