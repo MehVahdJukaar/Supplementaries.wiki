@@ -44,6 +44,8 @@
 * When a block is burned by fire it will have a change to create one of more ash layer, depending in its flammability
 * Ash layers are affected by gravity and can pile up
 * Can be harvested with a shovel and is used to craft soap
+* Can drop from burning mobs
+* Also found in basalt deltas
 * Rain will slowly wash away ash layers
 
 ## Soap Block
