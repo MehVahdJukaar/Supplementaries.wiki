@@ -70,7 +70,7 @@
 
 ## Antique Ink
 
-* A rare item which is often found in urns
+* A rare item which is often found in urns, fishing loot or sold by master cartographers
 * Can be used on any sign to change its font to a fancy "Antiquable" font
 * Can be crafted with a map to turn it into a Antique Map, giving it a treasure map like look
 * Can be crafted with a globe to get a Sepia Globe
