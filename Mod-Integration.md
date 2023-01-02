@@ -51,4 +51,4 @@ Also to note most integration features were made for forge mods. While they migh
 * Tooltip for Blackboards that has the same style as Quark map one
 * Computer Craft Tweaked Peripheral for Speaker Block
 * Cread Display Links can connect to many Supplementaries blocks. This includes blackboard allowing to make animated boards. Check out the ponder for more info. 
-* Blackboards are a special case and allow setting specific pixels when supplied strings in the format '(2,7)->red'
+* Blackboards are a special case and allow setting specific pixels when supplied strings in the format `(2,7)->red`
