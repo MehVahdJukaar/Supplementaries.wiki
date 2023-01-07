@@ -157,6 +157,10 @@
 ## Flint Block
 
 * A decorative and storage block that can provide a use for your extra flints
+* When pushed by a piston it can scrape agains any full face iron-like block to produce sparks.
+* If a flammable block is nearby it will catch fire! This allows to have a on demand durationless flint and steel
+* Opposite also works which means you can move an iron block agains a flint block instead
+* These interactions also work with Quark magnets
 
 ## Feather Block
 
