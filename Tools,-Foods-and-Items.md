@@ -25,6 +25,7 @@
 * A bounded flute will only call the pet that it was bound to
 * When used will play a random song from a selected list
 * Extra songs can be easily recorded with the /supplementaries record command and can be added with a datapack. Check out the Customisation section for more info
+* I renamed to the name of an existing song it will play that all the time. Check customization section for more
 
 ## Stasis Enchantment
 * Rarely found in end cities
