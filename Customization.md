@@ -173,7 +173,7 @@ Calles they will only play that specific song but only until your reload your ga
 }
 ```
 
-# Faucet Interactions
+### Faucet Interactions
 * Can be found in the `faucet_interactions` directory
 * Can be used to define custom behavior to extract fluid or items from a faucet
 * They have the following codec:
