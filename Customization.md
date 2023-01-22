@@ -172,3 +172,14 @@ Calles they will only play that specific song but only until your reload your ga
   "tick_mode": "client"
 }
 ```
+
+# Faucet Interactions
+* Can be found in the `faucet_interactions` directory
+* Can be used to define custom behavior to extract fluid or items from a faucet
+* They have the following codec:
+* "target" : RuleTest codec for target condition. can include randomness if using the proper one
+* "item" (optional) : ItemStack codec for output item
+* "fluid" (optional) : ResourceLocation for output fluid
+* "amount" (optional) : amount of fluid
+* "replace_with" (optional) : BlockState codec for replacing state. omit to leave as is
+
