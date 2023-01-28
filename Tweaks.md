@@ -7,7 +7,7 @@
 ## Custom Map Markers
 
 * You can now place some new markers on maps. To do so just click with a map on one of the required blocks.
-* The supported blocks are: Beacon, Beds, Sign Posts, Nether Portal, Conduit, Lodestone, Respawn Anchors, End Portal and Flags
+* The supported blocks are: Beacon, Beds, Sign Posts, Nether Portal, Bell, Campfires, Conduit, Lodestone, Respawn Anchors, End Portal and Flags
 * Some of these blocks will show the block name if they hold text or are renamed, just like vanilla banners
 
 ## Mob Head Tweaks
