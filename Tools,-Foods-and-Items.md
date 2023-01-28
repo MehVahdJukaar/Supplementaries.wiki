@@ -15,6 +15,7 @@
 * Player wont be slowed while using the item and can cycle through selected arrows with mouse movement, arrow keys, number keys or scroll wheel
 * Alternatively shift right click also cycles through selected arrows without opening a GUI
 * Alternatively you can access it using a keybind
+* Arrows and item arrows you pick up will go in your quiver if it contains non full stacks of the same kind
 * Can also be placed in a curio slot
 * Can hold up to 7 stacks of different arrows
 
@@ -53,6 +54,7 @@
 * A consumable projectile that will explode wherever it lands
 * Such explosion will only deal damage to mobs without destroying any block, with the exception of blocks that can be removed by water like tall grass
 * Blue Bombs are a more powerful version of bombs. They can be found by exploring, usually in chests
+* When exploding they can ignite nearby creepers
 * A blue bomb explosion will deal significant area damage to entities, will set them on fire and will afflict them with a weakness debuff
 * Blue Bombs do not explode on impact, instead they will flash once they hit something, giving players a split second to react, then they will detonate
 
