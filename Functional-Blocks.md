@@ -210,7 +210,8 @@
 
 * Acts as an early game shulker box with 9 slots
 * Sacks are heavy and when carrying more than 2 the player will have the overencumbered effect applied
-* Is a gravity block and will deal damage when it falls on an entity. Damage is less than an anvil but grater than sand
+* Mod includes a tag that you can assign to other items to make them behave like this too
+* Is a gravity block and will deal damage when it falls on an entity. Damage depends on sack content
 * Its slots and properties are configurable in the configs
 * Can be interacted with similar to a bundle
 * With quark installed it also has a fancy tooltip
