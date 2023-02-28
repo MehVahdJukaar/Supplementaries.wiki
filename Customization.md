@@ -126,6 +126,10 @@ As with any other mod you can change the mod textures and models with a texture 
 }
 ```
 
+### Hourglass Dusts
+* All parameters related to hourglass dusts can be tweaked via the jsons in the `hourglass_dusts `folder
+* Check out the already provided ones for an example, its self explanatory as they just contain texture and timing information
+
 ### Flute Songs
 * This folder contains all the songs that will be added to the flute song list
 * To add new ones I advise against doing it manually and instead you can register your noteblocks contraptions ingame using the `/supplementaries record` command
