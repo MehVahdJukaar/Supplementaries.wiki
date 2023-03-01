@@ -104,7 +104,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Faucets that have a liquid behind them can solidify concrete blocks below them
 * Can dump fluids in sponges effectively voiding them. The same can already be done with lava cauldrons making them ideal "trash can" solutions
 
-## Magma Cream Block
+## Magma Cream Block (1.16 only)
 
 * When pushed by a piston it will only attach itself with the block that faces its sticky (yellow) face
 * Lateral faces will act in a sort of semi-sticky way where they will stick but only to other magma blocks that are facing the same direction
