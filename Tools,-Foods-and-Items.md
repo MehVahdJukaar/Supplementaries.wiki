@@ -74,9 +74,10 @@
 ## Antique Ink
 
 * A rare item which is often found in urns, fishing loot or sold by master cartographers
-* Can be used on any sign to change its font to a fancy "Antiquable" font
+* Can be used on any sign to change its font to a fancy Antiquable font
 * Can be crafted with a map to turn it into a Antique Map, giving it a treasure map like look
 * Can be crafted with a globe to get a Sepia Globe
+* Can be crafted with an original written book to turn it into a Tattered book. Tattered books cant be copied and will use the Antiquable font
 
 ## Key
 
