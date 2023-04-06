@@ -12,6 +12,7 @@
 * [World and Entities](https://github.com/MehVahdJukaar/Supplementaries/wiki/World-and-Entities)
 * [Customisation](https://github.com/MehVahdJukaar/Supplementaries/wiki/Customization)
 * [Mod Integration](https://github.com/MehVahdJukaar/Supplementaries/wiki/Mod-Integration)
+* [Our Other Mods](https://github.com/MehVahdJukaar/Supplementaries/wiki/Our-Other-Mods)
 
 ### Configs
 
