@@ -1,6 +1,11 @@
-# Our Other Mods
+Be sure to check these mods out to enhance your Supplementaries experience even more!
+All of these are companion mods meant to work well together as they were all originally content that could have been put into supplementaries.
+Instead, as each of them had a distinct enough theme they have been made into a separate mod for ease of use.
 
-## Sleep Tight
+
+
+## Sleep Tight 
+https://www.curseforge.com/minecraft/mc-mods/sleep-tight
 
 A very comprehensive fully configurable rebalance and overhaul of the Minecraft sleeping system. The mod offers
 
@@ -13,6 +18,7 @@ A very comprehensive fully configurable rebalance and overhaul of the Minecraft 
  
 
 ## Haunted Harvest
+https://www.curseforge.com/minecraft/mc-mods/haunted-harvest
 
 A mod aimed at expanding some autumnal aspect of the game. It offers:
 
@@ -24,6 +30,7 @@ A mod aimed at expanding some autumnal aspect of the game. It offers:
 * Candies!
 
 ## Snowy Spirit
+https://www.curseforge.com/minecraft/mc-mods/snowy-spirit
 
 A winter themed mod which introduces a fun new ride
 
@@ -34,6 +41,7 @@ A winter themed mod which introduces a fun new ride
 
 
 ## Supplementaries Squared
+https://www.curseforge.com/minecraft/mc-mods/supplementaries-squared
 
 A mod where all scrapped or requested content that i didnt find fitting goes. Mainly include many block variants of existing supplementaries blocks.
 
@@ -44,5 +52,6 @@ A mod where all scrapped or requested content that i didnt find fitting goes. Ma
 * Gold Candle Holders
 
 ## Heartstones
+https://www.curseforge.com/minecraft/mc-mods/heartstones
 
 Never loose your important ones with this nifty little gadjet
