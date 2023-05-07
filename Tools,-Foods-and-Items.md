@@ -85,6 +85,7 @@
 * To lock a block first rename the key to your desired password, the click on the unbounded block
 * To clear the ownership simply shift click with the correct key on the locked block
 * To open a locked block you won't need to have the correct key in hand, it just needs to be in your inventory or Curio slot
+* Can be used in a dispenser to open key lockable blocks. Useful with lock blocks
 
 ## Candy
 
