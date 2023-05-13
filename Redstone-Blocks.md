@@ -100,7 +100,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Can extract items from the inventory below and spill them right below its nozzle with a one second interval
 * If placed next to a _fluid containing block_ it will start dripping fluid particles and show a visual fluid tray right below it if it's active
 * Once it's connected to a _fluid containing block_ behind it can pour those fluids in any possible fluid container block below it. This will only be possible in 250mb increment
-* _Fluid containing blocks_ include: Waterlogged blocks, Fluid tanks, Jars & goblets, Cauldrons (compatible with inspirations one too), special blocks like pancakes, tipped spikes, beehives and some modded ones like sappy logs or honey pots
+* _Fluid containing blocks_ include: Waterlogged blocks, Fluid tanks, Jars & goblets, Cauldrons (compatible with inspirations one too), special blocks like pancakes, tipped spikes, brewing stands, beehives and some modded ones like sappy logs or honey pots
 * Faucets that have a liquid behind them can solidify concrete blocks below them
 * Can dump fluids in sponges effectively voiding them. The same can already be done with lava cauldrons making them ideal "trash can" solutions
 
