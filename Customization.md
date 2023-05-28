@@ -71,15 +71,17 @@ As with any other mod you can change the mod textures and models with a texture 
 
 ``` 
 {
-   "id": "supplementaries:tnt",
    "target_block": {
      "block": "minecraft:tnt",
      "predicate_type": "minecraft:block_match"
-   }
+   },
+   "target_structures": "#minecraft:vilage",
+   "map_color": "0x2c292f"
  }
 ```
-* You will also have to provide a texture for it to use. This can be added in your resource pack under `supplementaries/textures/map/[id].png`, where id is the  id path that you previously used (in this example would be `tnt`)
+* You will also have to provide a texture for it to use. This can be added in your resource pack under `[packid]/textures/map_markers/[id].png`, where id is the the id is simply the name of the json you just added
 * Once this is done clicking with a map on a tnt block will place that marker on it
+* If a structure is provided instead these will be associated to that structure when a map that leads to one is generated. all parameters are optional
 
 ### Soft Fluids
 * Soft fluids is the internal data system used by Jars and Goblets
