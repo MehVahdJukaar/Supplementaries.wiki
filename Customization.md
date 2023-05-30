@@ -65,8 +65,8 @@ As with any other mod you can change the mod textures and models with a texture 
 
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
-* To do so simply add a simple json file that contains a resource location id in the `data/moonlight/map_markers` folder.
-* Additionally you can add a block predicate to specify which block that marker belongs to
+* To do so simply add a simple json file that contains a resource location id in the `data/[datapackname]/moonlight/map_markers` folder.
+* Additionally you can add a block predicate to specify which block that marker belongs to (target_block)
 * If you for example would want to add a to TNT blocks you would add something like this:
 
 ``` 
@@ -79,9 +79,9 @@ As with any other mod you can change the mod textures and models with a texture 
    "map_color": "0x2c292f"
  }
 ```
-* You will also have to provide a texture for it to use. This can be added in your resource pack under `[packid]/textures/map_markers/[id].png`, where id is the the id is simply the name of the json you just added
+* You will also have to provide a texture for it to use. This can be added in your resource pack under `[packid]/textures/map_marker/[id].png`, where id is the the id is simply the name of the json you just added
 * Once this is done clicking with a map on a tnt block will place that marker on it
-* If a structure is provided instead these will be associated to that structure when a map that leads to one is generated. all parameters are optional
+* If a structure is provided instead (target_structure) these will be associated to that structure when a map that leads to one is generated. all parameters are optional
 
 ### Soft Fluids
 * Soft fluids is the internal data system used by Jars and Goblets
