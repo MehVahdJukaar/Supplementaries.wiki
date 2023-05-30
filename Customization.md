@@ -66,7 +66,7 @@ As with any other mod you can change the mod textures and models with a texture 
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
 * These are found in `data/[datapackname]/moonlight/map_markers` folder.
-* You will also have to provide a texture for it to use. This can be added in your resource pack under `[packname]/textures/map_marker/[id].png`, where id is simply the name of the json you just added
+* You will also have to provide a texture for it to use. This can be added in your resource pack under `assets/[packname]/textures/map_marker/[id].png`, where id is simply the name of the json you just added
 * Markers have 3 extra parameters which define a block association, a structure association and a color association
 * `target_block` is a rule test and can be used to have a marker that represents a block. When that is there clicking on the block with a map will add the marker to it.
 * If you for example would want to add a to TNT blocks you would add something like this:
