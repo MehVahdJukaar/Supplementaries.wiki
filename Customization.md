@@ -184,11 +184,11 @@ Calles they will only play that specific song but only until your reload your ga
 
 ### Faucet Interactions
 * Can be found in the `faucet_interactions` directory
-* Can be used to define custom behavior to extract fluid or items from a faucet
+* Can be used to define custom behavior to extract fluid or items from the block behind a faucet
 * They have the following codec:
-* "target" : RuleTest codec for target condition. can include randomness if using the proper one
+* "target" : RuleTest codec for target condition (block behind). can include randomness if using the proper one
 * "item" (optional) : ItemStack codec for output item
 * "fluid" (optional) : ResourceLocation for output fluid
 * "amount" (optional) : amount of fluid
-* "replace_with" (optional) : BlockState codec for replacing state. omit to leave as is
+* "replace_with" (optional) : BlockState codec for replacing state. Useful if you have a block that can provide a fluid just once, for example a waterlogged block could become non waterlogged once water is extracted. omit to leave as is
 
