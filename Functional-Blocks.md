@@ -63,6 +63,7 @@
 * When it's displaying a written book it will only show one page at the time
 * The text resolution that is getting displayed depends on the amount of text in a page. Add whitespaces to make it render smaller
 * Once given a redstone pulse it will turn the currently displayed page onto the next one
+* Can be waxed to prevent interactions
 
 ## Fodder
 
@@ -100,6 +101,7 @@
 * The current drawing can be previewed using the item tool tip
 * Blackboards can be duplicated just like banners
 * Can be cleared by using a wet sponge or soap
+* Can be waxed to prevent interactions
 * Can accept glow ink
 * Colored blackboards can be enabled in the configs
 
