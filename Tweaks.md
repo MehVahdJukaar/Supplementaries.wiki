@@ -102,7 +102,7 @@
 * Flower pots can how be hanged from the ceiling
 * Notch apples can now be... unenchanted??
 * You can add item lore by crafting a name tag with any item
-* Banner pattern items have a tooltip preview
+* Banner pattern, Sherds and Paintings have tooltip previews
 * Vines can be placed below campfires
 * Added a /roll command to roll a random dice
 * Wearing a mob head will have a custom shader effect
