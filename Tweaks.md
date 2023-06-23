@@ -104,6 +104,8 @@
 * You can add item lore by crafting a name tag with any item
 * Banner pattern, Sherds and Paintings have tooltip previews
 * Vines can be placed below campfires
+* You can increase sign text color brightness
+* Sign text color is correctly shader according to orientation, just like all other blocks
 * Added a /roll command to roll a random dice
 * Wearing a mob head will have a custom shader effect
 * Evokers can... Wololoo wandering traders?
