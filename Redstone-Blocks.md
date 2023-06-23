@@ -57,6 +57,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * If a rope below it is retracted manually by shift clicking (see the rope section), the resulting rope item will get redirected in the pulley inventory
 * When rotated it will also rotate all the pulleys adjacent to it that are facing the same axis
 * Can also be rotated by using a crank
+* Pulleys can be chained together. This means that all chains and ropes being pulled/pushed by a pulley will have the chance to be accepted by a receiving pulley. When this happens they will also have the chance to be placed horizontally which is usually not possible. This effect has a 6 blocks range. Keep in mind that pulleys will always prioritize the down direction or a direction where a rope /chain is already present when unwinding
 * Just like ropes, pulling up or down chains and ropes with a pulley will also bring up and down the last block attached to the chain.
 
 ## Clock Block
