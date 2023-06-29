@@ -92,6 +92,7 @@
 
 ## Double Cakes
 * Cakes can now be stacked ontop of eachother creating a double cake!
+* Works with any modded cake too
 * Additionally vanilla cakes can now be eaten from all sides
 
 ## Misc
