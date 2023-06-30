@@ -37,12 +37,14 @@ As with any other mod you can change the mod textures and models with a texture 
 
 ### Tags
 * The mod contains many tags that control alot of its features.
+* Tags can be found under data/[mod_id]/tags/ in any mod or datapack data folder
 * If you want to add entries to one simply include a new tag json file in your datapack with only the new entries. They will get merged. 
 * If you want to remove entries you'll have to copy the existing file and set the `replace` property to true
  I'll list here some of the most popular ones and you can check out the entire list by viewing the mod builtin datapack
 - `cage_catchable` and `jar_catchable` : determines which mob can go in cages and jars
 - `eats_fodder` : a list of animals that will feed on fodder
 - `has_way_sign` and `way_sign_destinations` : biomes that can spawn way signs and structures that they point too. Edit these to disable way sign from spawning
+* Many other useful tags are available so please do check them out in the mods files
 
 ### Recipes and Loot Tables
 * This one is obvious but if you've never seen them before just letting you know that recipes and loot tables (from any mod) can be added and configured with datapacks
