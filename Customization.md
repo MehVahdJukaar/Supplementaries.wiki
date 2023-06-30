@@ -37,7 +37,7 @@ As with any other mod you can change the mod textures and models with a texture 
 
 ### Tags
 * The mod contains many tags that control alot of its features.
-* Tags can be found under data/[mod_id]/tags/ in any mod or datapack data folder
+* Tags can be found under `/data/[mod_id]/tags/` in any mod or datapack data folder
 * If you want to add entries to one simply include a new tag json file in your datapack with only the new entries. They will get merged. 
 * If you want to remove entries you'll have to copy the existing file and set the `replace` property to true
  I'll list here some of the most popular ones and you can check out the entire list by viewing the mod builtin datapack
@@ -48,6 +48,7 @@ As with any other mod you can change the mod textures and models with a texture 
 
 ### Recipes and Loot Tables
 * This one is obvious but if you've never seen them before just letting you know that recipes and loot tables (from any mod) can be added and configured with datapacks
+* By overriding changing loot tables you can alter what mobs drops, what is found in chests including stuff added by supplementaries. Here to check `/data/[mod_id]/loot_tables/` folder
 
 ### Custom Structure Maps Trades
 * Located in `data/structure_maps` folder, these json allow you to define custom villager trades that lead to specific structures
