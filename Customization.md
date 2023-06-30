@@ -39,6 +39,7 @@ As with any other mod you can change the mod textures and models with a texture 
 * The other way to configure things will be using datapacks. These two are not exclusive and should usually be used together since they both offer control over different aspects of the mod. This goes for all mods and even the base game.
 * If you aren't familiar datapacks are a powerful Vanilla tool are a way of exposing in-game internals through an easy to use interface that allows players to change many aspects of the game through simple text (.json) files. Datapacks are the server side equivalent of resource packs
 * Making simple datapacks is very easy and if you have never done it there are many tutorials online but in short it's just a matter of creating a folder and fill it up with text files in the right location.
+* The main resource for vanilla datapack is the 
 * Common tools to add datapacks is either making folders manually and loading them by putting it in the world folder or by using mods such as openloader/global datapacks which allow to have datapacks be loaded per game instea of per world.
 * An alternative tool to create datapacks is KubeJs or Craft tweaker. Note that these however only support vanilla objects
 * To view the base mod builtin datapack simply open the mod jar with WinRar  and navigate do that data folder or check it out directly [here](https://github.com/MehVahdJukaar/Supplementaries/tree/master/common/src/main/resources/data). You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
@@ -59,7 +60,7 @@ Vanilla data objects:
 
 ### Recipes and Loot Tables
 * This one is obvious but if you've never seen them before just letting you know that recipes and loot tables (from any mod) can be added and configured with datapacks
-* By overriding changing loot tables you can alter what mobs drops, what is found in chests including stuff added by supplementaries. Here to check `/data/[mod_id]/loot_tables/` folder
+* By overriding or changing a loot tables you can alter what mobs drops and what is found in chests including stuff added by supplementaries. Here to check `/data/[mod_id]/loot_tables/` folder
 
 Supplementaries unique data objects:
 
