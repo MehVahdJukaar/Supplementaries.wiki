@@ -3,8 +3,7 @@ The mod is highly configurable and includes many ways to customize it.
 There are 2 main ways to configure this and any other mod and you should be familiar with both
 
 * Configs
-* Texturepacks
-* Datapacks
+* Texturepacks/ Datapacks
 
 
  Here is explained how to do it
