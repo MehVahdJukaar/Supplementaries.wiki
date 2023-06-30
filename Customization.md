@@ -45,6 +45,7 @@ As with any other mod you can change the mod textures and models with a texture 
 * Here I'll point out the most important data entries that you might want to use to make a datapack for the mod. Note that there are many more
 
 Vanilla data objects:
+Quick explanation as the main resource for these is the official wiki.
 
 ### Tags
 * The mod contains many tags that control alot of its features.
