@@ -149,7 +149,14 @@ Supplementaries unique data objects:
 
 ### Hourglass Dusts
 * All parameters related to hourglass dusts can be tweaked via the jsons in the `hourglass_dusts `folder
-* Check out the already provided ones for an example, its self explanatory as they just contain texture and timing information
+* Check out the already provided ones for an example, its self explanatory as they just contain texture and timing information. Heres an example
+```
+{
+  "items": ["minecraft:blaze_powder"],
+  "duration": 277,
+  "texture":  "supplementaries:block/hourglass_blaze"
+}
+```
 
 ### Flute Songs
 * This folder contains all the songs that will be added to the flute song list
