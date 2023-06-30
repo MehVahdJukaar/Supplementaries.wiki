@@ -44,8 +44,9 @@ As with any other mod you can change the mod textures and models with a texture 
 * To view the base mod builtin datapack simply open the mod jar with WinRar  and navigate do that data folder or check it out directly [here](https://github.com/MehVahdJukaar/Supplementaries/tree/master/common/src/main/resources/data). You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
 * Here I'll point out the most important data entries that you might want to use to make a datapack for the mod. Note that there are many more
 
-Vanilla data objects:
-Quick explanation as the main resource for these is the official wiki.
+
+Vanilla data objects (check official wiki for more in depth explanation):
+
 
 ### Tags
 * The mod contains many tags that control alot of its features.
@@ -62,7 +63,9 @@ Quick explanation as the main resource for these is the official wiki.
 * This one is obvious but if you've never seen them before just letting you know that recipes and loot tables (from any mod) can be added and configured with datapacks
 * By overriding or changing a loot tables you can alter what mobs drops and what is found in chests including stuff added by supplementaries. Here to check `/data/[mod_id]/loot_tables/` folder
 
+
 Supplementaries unique data objects:
+
 
 ### Custom Structure Maps Trades
 * Located in `data/structure_maps` folder, these json allow you to define custom villager trades that lead to specific structures
