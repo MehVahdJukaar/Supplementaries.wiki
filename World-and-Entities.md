@@ -15,7 +15,7 @@
 
 * Flax can rarely spawn in its wild form along bodies of water in desert and arid biomes
 
-## Fireflies
+## Fireflies (1.16 only)
 
 * A new passive mob that spawns at night and does nothing except wandering around blinking whenever it pleases
 * Can spawn in plain, swampy and magic biomes
