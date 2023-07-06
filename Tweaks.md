@@ -15,6 +15,8 @@
 * Candles can be placed ontop of mob heads
 * Mob heads can be stacked ontop of eachother
 * Changed the default skull sound to be the same as the bone block one
+* Wearing a mob head will give you the spectator effect that you usually get when spectating them
+* Extra ones have been added aswell such as for enderman head ("enchantment glint" vision) and skeleton head (sepia vision)
 
 ## Adventurer Maps
 
@@ -35,6 +37,7 @@
 
 * Feeding a stack of rotten flesh to a owned skeleton horse will slowly convert it into a zombie horse
 * Additionally zombie horses can breath underwater just like skeleton ones
+
 
 ## Placeable Books
 
