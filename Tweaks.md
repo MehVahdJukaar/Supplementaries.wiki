@@ -114,6 +114,7 @@
 * Added a /roll command to roll a random dice
 * Wearing a mob head will have a custom shader effect
 * Evokers can... Wololoo wandering traders?
+* Hitting a black cat will get you unluck. Unluck will also make lightning's more likely to hit you
 * Crossbows loaded with tipped arrows will have their arrow tip texture change color accordingly
 * Brewing stand potion texture will now change color depending on the contained potion in each slot
 * Added right click action to the clock item which will function just like clicking on a clock block
