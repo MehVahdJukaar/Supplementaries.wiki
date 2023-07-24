@@ -16,7 +16,7 @@
 ### Configs
 
 Supplementaries is a highly customizable mod and includes many options to tweak it exactly how you want
-Refer to the related section here (https://github.com/MehVahdJukaar/Supplementaries/wiki/Customization)
+Refer to the related [config section here](https://github.com/MehVahdJukaar/Supplementaries/wiki/Customization)
 
 Note that this Wiki is contains information relevant to the latest mod Forge version. This means that you'll find newer features not present on older versions while for fabric latest version some small features here and there might be missing or worse
 
