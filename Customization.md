@@ -14,7 +14,7 @@ There are 2 main ways to configure this and any other mod and you should be fami
 * To edit these you can either do it manually with a text editor or install the mod _Configured_ to do it from the ingame menu
 * All configs are commented with a description that explain what they do so I wont need to explain those here
 * With _Configured_ installed you can access the config menu by pressing the "s" button in your esc menu (or turn it on in the configs if its disabled once you get there) or by typing `/supplementaries configured` in chat
-* You will find 3 config files in your `/configs` directory, located in your installation folder: `supplementaries-common.toml`, `supplementaries-client.toml` and `supplementaries-registry.toml`
+* You will find 3 config files in your `/configs` directory, located in your installation folder: `supplementaries-common.toml`, `supplementaries-client.toml` and `supplementaries-registry.toml`. Note that the last 2 have been merged in verisons >1.19
 
 ###  Client Configs
 * Client contains settings that are client only and mainly related to visuals
