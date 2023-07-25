@@ -124,6 +124,7 @@
 * An optional config is avialable in the configs that allows them to get bounded to the first player the places them, without the need to use a key
 * To unlock and clear the ownership of a safe simply shift click on it with its key or a tripwire hook if simple safes are enabled
 * In the configs one can also enable an option to make them indestructible unless one holds the correct key
+* Creative players can bypass locks
 
 ## Netherite Doors & Trapdoors
 
@@ -134,6 +135,7 @@
 
 * When powered by redstone will disable any interaction with any player
 * This means that a powered door cannot be opened or closed regardless of its state
+* Creative players can bypass locks
 
 ## Iron Gates
 
