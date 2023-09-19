@@ -52,6 +52,6 @@ A mod where all scrapped or requested content that i didnt find fitting goes. Ma
 * Gold Candle Holders
 
 ## Heartstones
-https://www.curseforge.com/minecraft/mc-mods/heartstones
+https://www.curseforge.com/minecraft/mc-mods/heartstone
 
-Never loose your important ones with this nifty little gadjet
+Never loose your important ones with this nifty little gadget
