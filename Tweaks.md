@@ -10,6 +10,11 @@
 * The supported blocks are: Beacon, Beds, Sign Posts, Nether Portal, Bell, Campfires, Conduit, Lodestone, Respawn Anchors, End Portal and Flags
 * Some of these blocks will show the block name if they hold text or are renamed, just like vanilla banners
 
+## Colored maps
+
+Maps will now show biome and block colours for all blocks tagged as "supplementaries:tinted_on_maps"
+
+
 ## Mob Head Tweaks
 
 * Candles can be placed ontop of mob heads
