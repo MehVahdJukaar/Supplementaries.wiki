@@ -19,6 +19,22 @@
 * Can also be placed in a curio slot
 * Can hold up to 7 stacks of different arrows
 
+## Altimeter
+
+* Visually shows current height
+* Texture changes with elevation and dimension
+* Custom ones can be added aswell by following same convention as the ones already added
+* Right clicking will show y level
+* By default texture scrolls 1 pixel up every 4 blocks
+* Animation cam be made smoother in confgs
+
+## Slice Maps
+
+* Display the world as viewed from a certain y level
+* Require the player to stand on or have view on the target level, so to avoid x-ray
+* Have reduced range than normal maps
+* Pair well with "Map Atlases" mod
+
 ## Flute
 
 * Can be played to summon nearby non sitting owned pets to the player
