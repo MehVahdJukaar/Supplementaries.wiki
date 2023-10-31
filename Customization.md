@@ -171,7 +171,7 @@ Supplementaries unique data objects:
 Calles they will only play that specific song but only until your reload your game.
 * You can now open that file and edit the "weight" parameter which determines the frequency of that song when being selected by a flute
 * Now the only thing left to do is to take that file and add it to the `/flute_songs` folder in your datapack
-* Addotionally you can also convert MIDI songs to this format using the midi_converter.py script located in that folder in the mod files. Note that the song already needs to have some reasonably sized quantized time interval to play at a reasonable speed ingame
+* Addotionally you can also convert `MIDI` songs to this format using the `midi_converter.py` script located in that folder in the mod files. Note that the song already needs to have some reasonably sized quantized time interval to play at a reasonable speed ingame
 
 ### Captured Mobs Properties
 * This folder contains information on how various mobs should be treated when captured by cages and jars
