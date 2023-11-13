@@ -43,7 +43,7 @@ As with any other mod you can change the mod textures and models with a texture 
 * An alternative tool to create datapacks is KubeJs or Craft tweaker. Note that these however only support vanilla objects
 * To view the base mod builtin datapack simply open the mod jar with WinRar  and navigate do that data folder or check it out directly [here](https://github.com/MehVahdJukaar/Supplementaries/tree/master/common/src/main/resources/data). You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
 * Here I'll point out the most important data entries that you might want to use to make a datapack for the mod. Note that there are many more.
-* Once again to alter any of the following sections you'll need to **make your own datapack**
+* Once again to alter any of the following sections you'll need to **make your own datapack**. Another quick way to get started with those is to just download a random one off curseforge and then clean its content.
 
 
 Vanilla data objects (check official wiki for more in depth explanation):
