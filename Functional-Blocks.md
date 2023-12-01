@@ -81,6 +81,11 @@
 * By default they can only accept negative lingering potions and have infinite charge.
 * You can however enable an alternative mode in the configs which allows them to have 16 changes and accept any potion. Charges will only be depleted when an entity that does not have that potion effect walks over them
 
+## Hat Stand
+
+* Like an armor stand but just the head
+* Shift click with empty had to wobble it
+
 ## Planter
 
 * Can support any plant or crop without the need of water, useful for nether farms
