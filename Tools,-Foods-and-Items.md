@@ -31,6 +31,7 @@
 ## Slice Maps
 
 * Display the world as viewed from a certain y level
+* Slice map y level is decided whenever its first created
 * Require the player to stand on or have view on the target level, so to avoid x-ray
 * Have reduced range than normal maps
 * Pair well with "Map Atlases" mod
