@@ -9,6 +9,7 @@
 * You can now place some new markers on maps. To do so just click with a map on one of the required blocks.
 * The supported blocks are: Beacon, Beds, Sign Posts, Nether Portal, Bell, Campfires, Conduit, Lodestone, Respawn Anchors, End Portal and Flags
 * Some of these blocks will show the block name if they hold text or are renamed, just like vanilla banners
+* Additionally all structures of note rom base game and a few oter mods will have custom map markers. These are only obtainable through the map loot function or ingame via the Adventurer or Custom Maps Villager trades feature.
 
 ## Colored maps
 
