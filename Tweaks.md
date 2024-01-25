@@ -104,6 +104,14 @@ Maps will now show biome and block colours for all blocks tagged as "supplementa
 * Works with any modded cake too
 * Additionally vanilla cakes can now be eaten from all sides
 
+## Exploration Map Quills
+* This feature is only on with Quark
+* Replaces exploration maps with Maps and Quill.
+* In vanilla when you open a chest the game hangs up and can lag quite a bit while it tries to find a structure target.
+* Here instead this happens only when the quill is used and can happen offthread with no lag
+* Note that this feature has the side effect that quills get placed in chest regardless if a structure exist nearly or not, as opposed to what happens on vanilla where after a big lag spik you would not find any map in the chest
+* Instead youll get a quill which, if it fails, can still be used further away to try finding something again
+
 ## Misc
 
 * Inserting a Pancake into a Jukebox will play a new tune, Pancake Music (Credits to STiiX)
