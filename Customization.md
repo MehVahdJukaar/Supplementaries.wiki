@@ -111,7 +111,7 @@ before 1.20
 ### Custom Villager trades
 
 Similarly to what used above thanks to Moonlight you can also add custom trades to any villager (see its page).
-Located in `data/minecraft/moonlight/villager_trades/[villager profession]` folder (or supplementaries folder if you want to edit red merchant).
+Located in `data/[villager mod id]/moonlight/villager_trades/[villager profession name]` folder.
 I suggest to check out the mod own data folder as an example for this.
 
 ### Map Markers
