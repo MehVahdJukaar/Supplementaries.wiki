@@ -114,6 +114,31 @@ Similarly to what used above thanks to Moonlight you can also add custom trades 
 Located in `data/[villager mod id]/moonlight/villager_trades/[villager profession name]` folder.
 I suggest to check out the mod own data folder as an example for this.
 
+Here is the basic simple trade json type. Note that other more specialized ones exist. See mod datapack for example.
+
+Here only first 2 parameters are required, rest is optional.
+
+``` json
+{
+  "offer": {
+    "id": "minecraft:stone",
+    "Count": 1
+  },
+  "price": {
+    "id": "minecraft:emerald",
+    "Count": 4
+  },
+  "price_secondary": {
+    "id": "minecraft:cobblestone",
+    "Count": 1
+  },
+  "max_trades": 16,
+  "price_multiplier": 0.05,
+  "xp": 5,
+  "level": 2
+}
+```
+
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
 * These are found in `data/[datapackname]/moonlight/map_markers` folder.
