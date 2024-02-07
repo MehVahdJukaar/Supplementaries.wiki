@@ -70,10 +70,31 @@ Supplementaries unique data objects:
 
 
 ### Custom Structure Maps Trades
-* Located in `data/structure_maps` folder, these json allow you to define custom villager trades that lead to specific structures
+* Located in `data/structure_maps` or `data/moonlight/villager_trades/[villager profession]` (1.20+) folder, these json allow you to define custom villager trades that lead to specific structures
 * Here is an example json. Only the first parameter is needed as the others are optional and will default to reasonable values
 * The `MapMarker` parameter represend an id of a registered Map Marker, either vanilla or custom. See below
-``` 
+
+1.20+
+Only first 2 param are needed. Rest is optional. Names are self explicative.
+{
+  "item": "minecraft:emerald",
+  "structure": "minecraft:igloo",
+  "map_color": "0xff00ffff",
+  "map_name": "My Custom Map",
+  "map_marker": "supplementaries:igloo"
+  "price_min": "7",
+  "price_max": "13",
+  "price_secondary": {
+    "id": "minecraft:compass",
+    "Count": 1
+  },
+  "max_trades": 16,
+  "price_multiplier": 0.05,
+  "level": 2
+}
+
+before 1.20
+``` json
 {
   "structure": "minecraft:igloo",
   "color": "0xff00ffff",
@@ -84,6 +105,12 @@ Supplementaries unique data objects:
   "mapMarker": "supplementaries:igloo"
 }
 ``` 
+
+### Custom Villager trades
+
+Similarly to what used above thanks to Moonlight you can also add custom trades to any villager (see its page).
+Located in `minecraft/data/moonlight/villager_trades/[villager profession]` folder (or supplementaries folder if you want to edit red merchant).
+I suggest to check out the mod own data folder as an example for this.
 
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
