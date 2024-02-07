@@ -122,7 +122,7 @@ I suggest to check out the mod own data folder as an example for this.
 * `target_block` is a rule test and can be used to have a marker that represents a block. When that is there clicking on the block with a map will add the marker to it.
 * If you for example would want to add a to TNT blocks you would add something like this:
 
-``` 
+``` json
 {
    "target_block": {
      "block": "minecraft:tnt",
@@ -148,7 +148,7 @@ I suggest to check out the mod own data folder as an example for this.
 - `food`: description of the item from which it should inherit the food properties. Food divider determines how much the stats gained from said item will be divided when drinking one unit of fluid.
 * Take a look at the built-in pack for more examples
 * Here is an example of a possible fluid one might add to add support for one of their bottle "my_mod:my_bottle"
-```
+``` json
 {
   "id": "my_mod:my_soft_fluid",
   "containers": [
@@ -185,7 +185,7 @@ I suggest to check out the mod own data folder as an example for this.
 ### Hourglass Dusts
 * All parameters related to hourglass dusts can be tweaked via the jsons in the `hourglass_dusts `folder
 * Check out the already provided ones for an example, its self explanatory as they just contain texture and timing information. Heres an example
-```
+``` json
 {
   "items": ["minecraft:blaze_powder"],
   "duration": 277,
@@ -217,7 +217,7 @@ Calles they will only play that specific song but only until your reload your ga
 * `force_fluid`, used for fish like mobs, will force a fluid to render alongside the mob. Should match what's inside their bucket.
 * `loot`, contains a set of `loot_table` and `chance`. These will be used to access a loot table at that location and roll it each tick with the specified chance
 * Below is an example json
-```
+``` json
 {
   "owners": [
     "ecologics:firefly"
