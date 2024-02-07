@@ -76,6 +76,7 @@ Supplementaries unique data objects:
 
 1.20+
 Only first 2 param are needed. Rest is optional. Names are self explicative.
+``` json
 {
   "item": "minecraft:emerald",
   "structure": "minecraft:igloo",
@@ -92,6 +93,7 @@ Only first 2 param are needed. Rest is optional. Names are self explicative.
   "price_multiplier": 0.05,
   "level": 2
 }
+```
 
 before 1.20
 ``` json
