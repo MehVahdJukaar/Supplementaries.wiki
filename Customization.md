@@ -70,7 +70,7 @@ Supplementaries unique data objects:
 
 
 ### Custom Structure Maps Trades
-* Located in `data/structure_maps` or `data/moonlight/villager_trades/[villager profession]` (1.20+) folder, these json allow you to define custom villager trades that lead to specific structures
+* Located in `data/structure_maps` or `data/minecraft/moonlight/villager_trades/[villager profession]` (1.20+) folder, these json allow you to define custom villager trades that lead to specific structures
 * Here is an example json. Only the first parameter is needed as the others are optional and will default to reasonable values
 * The `MapMarker` parameter represend an id of a registered Map Marker, either vanilla or custom. See below
 
@@ -111,7 +111,7 @@ before 1.20
 ### Custom Villager trades
 
 Similarly to what used above thanks to Moonlight you can also add custom trades to any villager (see its page).
-Located in `minecraft/data/moonlight/villager_trades/[villager profession]` folder (or supplementaries folder if you want to edit red merchant).
+Located in `data/minecraft/moonlight/villager_trades/[villager profession]` folder (or supplementaries folder if you want to edit red merchant).
 I suggest to check out the mod own data folder as an example for this.
 
 ### Map Markers
