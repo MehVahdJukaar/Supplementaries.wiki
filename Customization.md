@@ -75,7 +75,7 @@ Supplementaries unique data objects:
 * The `MapMarker` parameter represend an id of a registered Map Marker, either vanilla or custom. See below
 
 1.20+
-Only first 2 param are needed. Rest is optional. Names are self explicative.
+Only first 3 param are needed. Rest is optional. Names are self explicative.
 ``` json
 {
   "type": "supplementaries:structure_map"
@@ -99,7 +99,6 @@ Only first 2 param are needed. Rest is optional. Names are self explicative.
 before 1.20
 ``` json
 {
-  "type": "simple"
   "structure": "minecraft:igloo",
   "color": "0xff00ffff",
   "mapName": "My Custom Map",
@@ -118,10 +117,11 @@ I suggest to check out the mod own data folder as an example for this.
 
 Here is the basic simple trade json type. Note that other more specialized ones exist. See mod datapack for example.
 
-Here only first 2 parameters are required, rest is optional.
+Here only first 3 parameters are required, rest is optional.
 
 ``` json
 {
+  "type": "simple"
   "offer": {
     "id": "minecraft:stone",
     "Count": 1
