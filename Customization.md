@@ -76,6 +76,7 @@ Supplementaries unique data objects:
 
 1.20+
 Only first 3 param are needed. Rest is optional. Names are self explicative.
+Note that structure is a tag of target structure.
 ``` json
 {
   "type": "supplementaries:structure_map"
