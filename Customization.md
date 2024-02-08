@@ -78,6 +78,7 @@ Supplementaries unique data objects:
 Only first 2 param are needed. Rest is optional. Names are self explicative.
 ``` json
 {
+  "type": "supplementaries:structure_map"
   "item": "minecraft:emerald",
   "structure": "minecraft:igloo",
   "map_color": "0xff00ffff",
@@ -98,6 +99,7 @@ Only first 2 param are needed. Rest is optional. Names are self explicative.
 before 1.20
 ``` json
 {
+  "type": "simple"
   "structure": "minecraft:igloo",
   "color": "0xff00ffff",
   "mapName": "My Custom Map",
