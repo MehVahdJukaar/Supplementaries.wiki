@@ -46,6 +46,7 @@ The rotation action will continue regardless if the block is powered or not and 
 * Rotation frequency (or speed for entities) depends on the redstone power the block has
 * Toggling the block by right clicking will reverse the rotation direction
 * Can be placed facing all directions
+* Can shuffle inventory content when rotating any inventory block over the horizonta axis 
 * Also constantly rotates entities that are standing on it (only works when facing upwards)
 * Rotation period starts at 4 ticks for 15 power and increases linerily until it reaches 60 ticks at 1 power
 
