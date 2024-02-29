@@ -5,6 +5,7 @@ The reason why its wiki is being kept here is purely practical.
 
 Following will be a list of features divided by block to which they have been added
 
+
 ## Lanterns
 
 * Vanilla and modded lanterns can now be placed on walls!
@@ -12,6 +13,7 @@ Following will be a list of features divided by block to which they have been ad
 * Animation and fancy renderer can be disabled and replaced with a static block model in the config. This could give a very slight fps boost (this option is also always on when looking at them at a certain distance)
 * Lanterns will have a unique animation when in first or third person
 * Works with any modded lantern and is controlled by a tag
+
 
 ## Cauldrons
 
@@ -23,3 +25,68 @@ Following will be a list of features divided by block to which they have been ad
 * Boiling cauldrons can inflict boiling damage
 * Stepping into a splash or lingering potion cauldron will apply that potion
 * Improved model with Translucency and Ambient Occlusion
+
+
+## Lecterns
+
+* When holding a Book and Quill will have a new GUI that adds a Quill button and an Ink Well button
+* Click on the Ink Well to cycle between available font colors
+* Click on the Quill to cycle between available fonts
+* Can now interact with hoppers!
+ 
+
+## Hanging Signs
+
+* Can hold any item on both their faces
+* Can also display a banner patterns (requires Supplementaries)
+* When attached to walls will swing with physics!
+* Will display a visual connection when attached to fence, walls or similar blocks
+ 
+
+## Jukeboxes
+
+* Now visually show the disc they are playing
+* They come with new and improved model
+* Disc show will also spin while it's playing
+* Works with ANY disc, modded or not
+
+## Carpets
+* Can be placed on Slabs
+* Can be placed on Stairs
+* Same goes for moss carpets
+
+
+## Cakes
+
+* Can be stacked by placing two ontop of eachother. Works with ANY cake
+* Vanilla cakes can also be rotated
+ 
+
+## Lilypads
+
+* Can have any block placed on them
+* This works by making them occupy the block below, turning them into a waterlogged block
+* Will revert back when the block is removed
+* Can be made to work with any lilypad (feedback needed)
+ 
+
+## Mob Heads
+
+* Can be stacked. Works with ANY skull in any combination
+* Can have candles placed ontop
+* Candle will leave a wax overlay on the skull
+ 
+
+## Brewing Stands
+
+* Now will have their potion bottles colored according to what they are holding
+ 
+
+## Banners &  Pots
+
+* Can be placed on ceilings
+
+
+## Tripwire Hook
+
+* Can hold tools when you shift click on one
