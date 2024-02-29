@@ -1,3 +1,9 @@
+# Tweaks
+
+Note that some of theres features were moved to the Amendments mod. Refer to the Amendments section on this wiki to see the full list of features.
+They will also remain here as they are relevant for older versions
+
+
 ## Wall Lanterns
 
 * Vanilla and modded lanterns can now be placed on walls!
