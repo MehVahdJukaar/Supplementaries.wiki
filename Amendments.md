@@ -25,6 +25,7 @@ Following will be a list of features divided by block to which they have been ad
 * Boiling cauldrons can inflict boiling damage
 * Stepping into a splash or lingering potion cauldron will apply that potion
 * Improved model with Translucency and Ambient Occlusion
+* Can be used to brew stews. Just throw the correct ingredients into a boiling water cauldron
 
 
 ## Lecterns
