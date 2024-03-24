@@ -142,6 +142,17 @@ Here only first 3 parameters are required, rest is optional.
 }
 ```
 
+### Removing Custom Villager Trades
+
+To remove a custom tarde simply place a json file in its location with the following content. This is very similar to how it's done for other data files for vanilla datapacks entries.
+
+``` json
+{
+  "type": "no_op"
+}
+```
+
+
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
 * These are found in `data/[datapackname]/moonlight/map_markers` folder.
