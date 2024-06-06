@@ -79,14 +79,14 @@ Only first 3 param are needed. Rest is optional. Names are self explicative.
 Note that structure can be structure id, tag (#) or structure list with []
 ``` json
 {
-  "type": "supplementaries:structure_map"
+  "type": "supplementaries:structure_map",
   "item": "minecraft:emerald",
   "structure": "minecraft:igloo",
   "map_color": "0xff00ffff",
   "map_name": "My Custom Map",
-  "map_marker": "supplementaries:igloo"
-  "price_min": "7",
-  "price_max": "13",
+  "map_marker": "supplementaries:igloo",
+  "price_min": 7,
+  "price_max": 13,
   "price_secondary": {
     "id": "minecraft:compass",
     "Count": 1
