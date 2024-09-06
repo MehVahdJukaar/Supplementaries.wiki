@@ -170,6 +170,7 @@
 * If a flammable block is nearby it will catch fire! This allows to have a on demand durationless flint and steel
 * Opposite also works which means you can move an iron block agains a flint block instead
 * These interactions also work with Quark magnets
+* Stepping on one with some iron boots will also set stuff on fire
 
 ## Feather Block
 
