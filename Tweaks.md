@@ -28,7 +28,7 @@ Maps will now show biome and block colours for all blocks tagged as "supplementa
 * Mob heads can be stacked ontop of eachother
 * Changed the default skull sound to be the same as the bone block one
 * Wearing a mob head will give you the spectator effect that you usually get when spectating them
-* Extra ones have been added aswell such as for enderman head ("enchantment glint" vision) and skeleton head (sepia vision)
+* Extra ones have been added aswell such as for enderman head, skeleton, dragon and piglin
 
 ## Adventurer Maps
 
@@ -80,6 +80,7 @@ Maps will now show biome and block colours for all blocks tagged as "supplementa
 * Bells will also visually connect to those chains and ropes. Currently Doesn't work with Flywheel installed
 
 ## Enderman head
+
 * Will open it's mouth and emit a redstone signal when being stared at
 * Signal strength depends on how long you look at it
 * Drops like other heads
@@ -89,6 +90,14 @@ Maps will now show biome and block colours for all blocks tagged as "supplementa
 
 * Introducing _vandalism_ in Minecraft! Throw bricks at your foes
 * Thrown bricks can break glass blocks in a random pattern
+
+## Throwable Slimeballs
+
+* Can bounce off anything
+* When they hit something they will make the entity have a slimed overlay
+* Slimed overlay halves jump height (can be turned off)
+* Using soap or swimmig will clear the slimed overlay
+* Slimes themselves can also inflict this effect when hitting an entity directly
 
 ## XP Bottling
 
@@ -105,12 +114,8 @@ Maps will now show biome and block colours for all blocks tagged as "supplementa
 * Use a hoe on a block of gravel to rake it in the direction you are facing
 * Unlike farmland it can be tilled in all directions and can curve too
 
-## Double Cakes
-* Cakes can now be stacked ontop of eachother creating a double cake!
-* Works with any modded cake too
-* Additionally vanilla cakes can now be eaten from all sides
-
 ## Exploration Map Quills
+
 * This feature is only on with Quark
 * Replaces exploration maps with Maps and Quill.
 * In vanilla when you open a chest the game hangs up and can lag quite a bit while it tries to find a structure target.
