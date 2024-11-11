@@ -42,6 +42,14 @@
 * Like sconces can be lit up and extinguished in many ways like with fire charges, flaming arrows, gunpowder or shovels to name a few
 * come in 17 colors
 
+## Awning
+
+* Can be tilted when clicked with an empty hand
+* Shifting while on an awinign will make the player fall through it
+* Falling on an awning will make the player bounce off of it, depending on its angle too!
+* Can be placed on supporting blocks as well as against themselves
+* Can be placed on both upper and lower part of a block
+
 ## Pedestal
 
 * When stacked vertically will visually connect
@@ -90,6 +98,19 @@
 
 * Dissolves into particles when it touches water
 * Dissolves in rain
+
+## Lunch Box
+
+* Can hold any food item, up to 9 stacks of them
+* Press `Right Click` to open/close the item
+* Once open you can eat from it the food it contains
+* Press `Left Click` to switch the food you have selected. The item must be _closed_ first though
+* Shift Click to place the item down as a block
+
+## Gravel Bricks
+
+* When jumping on it or falling on it, the block will break
+* Can be made into a Suspicious variant holding any item
 
 ## Notice Board
 
