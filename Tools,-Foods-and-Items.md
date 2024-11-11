@@ -19,6 +19,14 @@
 * Can also be placed in a curio slot
 * Can hold up to 7 stacks of different arrows
 
+## Lunch Box
+
+* Can hold any food item, up to 9 stacks of them
+* Press Right Click to open/close the item
+* Once open you can eat from it the food it contains
+* Press Left Click to switch the food you have selected. The item must be closed first though
+* Shift Click to place the item down as a block
+
 ## Altimeter
 
 * Visually shows current height
