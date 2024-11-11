@@ -7,6 +7,33 @@
 * Will also spin once powered by redstone
 * Can give off a comparator output that depends on the current face. Useful for activation mechanisms
 
+## Cannon
+
+* Can shoot any item
+* Shot blocks will be placed (just like with slingshots)
+* Projectile items will be shot as entities (supports all mods)
+* Shooting power depends on the selected gunpowder level
+* Can be placed on all the sides of a block
+* Can be activated by flint and steel, gunpowder trail or redstone
+* Projectiles shot by the player will count as such. Try enderpearls!
+* Each selected gunpowder level will require and consume 1 gunpowder item when cannon is shot
+* Clicking on the maneuver button or shift clicking will activate the maneuver mode
+* Rotate your mouse to aim the cannon precisely where you want
+* Maneuver mode will show exactly where the projectile will land, regardlesss of the projectile type
+* Increase power level with _Scroll Wheel_
+* Has 3 aiming mode: parabolic 1, parabolic 2 and manual aim. Switch between them using _Space Bar_
+* Press _Left Click_ to fire, `Right Click` to hide the trajectory lines
+* Exit the mode with _E_, _Shift_ or _Esc_
+
+## Cannonball
+
+* Cannon specific projectile
+* Will break blocks it touches based of its Kinetic Energy
+* Every broken block will subtact energy (speed) from it proportional to the block hardness value
+* Can bounce off the ground when shot from a steep angle
+* Will interact kinetically with all entities, transferring part of its energy to them depending on their mass (hitbox)
+* This include cannonballs themselves, try to bounce them off eachother!
+
 ## Candle Holders
 
 * Can be placed on walls, floors and ceilings
@@ -31,6 +58,12 @@
 * Due to the different resolution and shape they use a different set of texture for their patterns. This means that new unique shapes can be created
 * Can be crafted from existing banners and come in all colors
 * Can be lowered and raised if placed on top a pole made with placeable sticks
+
+## Bunting
+
+* Can be placed on Ropes
+* Come in all colors
+* Will swing in the wind
 
 ## Present
 
