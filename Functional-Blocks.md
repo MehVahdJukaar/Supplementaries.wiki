@@ -56,6 +56,7 @@
 ## Sugar Cube
 
 * Dissolves into particles when it touches water
+* Dissolves in rain
 
 ## Notice Board
 
@@ -86,15 +87,29 @@
 * Like an armor stand but just the head
 * Shift click with empty had to wobble it
 
+## Lumisene Liquid
+
+* A finite liquid
+* Up to 16 layers can be in a single block
+* Will spread out evenly as thin as possible
+* A bucket can deploy and scoop exactly 16 connected layers
+* Has unique light properties
+* Cool iridescent animated texture
+* Can be lit on fire and instantly spreads to all connected blocks
+* Stepping on can apply the flammable effect for a few seconds
+* Drinking from a bottle will apply the glowing effect and the flammable one
+* Flammable effext extends the on fire duration and makes the affected entity spread fire as they walk
+* Floats on water
+
 ## Planter
 
 * Can support any plant or crop without the need of water, useful for nether farms
 * Also prevent the crop from being trampled
 * Have optional farmers delight rich soil support
 
-## Hanging Signs
+## Hanging Signs (1.19-)
 
-* Can hold and display either text, an item or a banner pattern
+* Can hold and display either text, an item or a banner pattern or even a map
 * Can be attached to the bottom of a block or to the side and will visually connect to fences and walls
 * Will visually swing when hit by entities
 
@@ -161,6 +176,7 @@
 * Falling down ropes will not slow you down but still prevent fall damange. A cool sound will also play
 * Can burn really fast similar to gunpowder
 * Can spawn in mineshafts in a rare new elevator piece
+* Can support Buntings
 
 
 ## Flint Block
@@ -183,26 +199,27 @@
 * Cats will occasionally sit on it
 * One single item can be hidden below it. To do so shift click on any face except the top one
 
-## Sconce, Candelabras and Candle Holders
+## Sconce, Candelabras and Candle Holders, Fire Pits
 
 * Decorative items that are meant to provide an alternative to torches
 * Can be lit with flint and still, fire charges, fi re arrows or placeable gunpowder
 * Can be unilt by waterlogging or by using a water splash potion
 * Won't break when waterlogged
 
-## Sign Posts
+## Way Signs
 
 * Up to two of them can be placed on any fence or placed stick
 * Their orientation depends on the way the player faces when placing them
 * Their direction is always set but it can be reversed by shift clicking one
 * Click on one with a compass to make it point toward the pointer position (either the world spawn or lodestone position)
 * Like all signs they support dyes and inks
+* Can also be placed against walls
 
 ## Flower Box
 
-* Like a flower pot but can hold up to 3 plants
-* Can also hold double plants
-* Can be placed in the middle of a block or to the side in all directions
+* Can hold tall flowers and similar plants (such as vines, cave vines, nether vines and such)
+* Can be configured to hold up to 3 plants instead
+* Can be placed in the middle of a block or to the side in all directions and even hanged from ceilings
 
 ## Statue
 
@@ -210,11 +227,6 @@
 * Some items have special visuals like candles, tools and swords
 * When powered with redstone it will wave
 * Patreons and donators can access unique statues with their skins through renaming one with their name
-
-## Copper and Crimson Lanterns
-
-* New lantern like blocks
-* Can be turned on with a flint and steel and off with an empty hand
 
 ## Sack
 
@@ -254,6 +266,6 @@
 
 ## New Building Blocks
 
-* New Blocks: Blackstone Tiles & Lantern, Stone Tiles & Lantern, Deepslate Lantern, Endstone Lanter, Checker Block, Ash Bricks
+* New Blocks: Blackstone Tiles & Lantern, Stone Tiles & Lantern, Deepslate Lantern, Endstone Lanter, Checker Block, Ash Bricks, Fine Wood
 * Just some simple building blocks that I felt were missing. Oddly enough that's all. Crazy I know xD
 
