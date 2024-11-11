@@ -27,6 +27,12 @@
 * Press Left Click to switch the food you have selected. The item must be closed first though
 * Shift Click to place the item down as a block
 
+## Confetti Popper
+
+* Makes confetti. Fun!
+* Can be placed on your head for a party hat
+* Creepers can also wear them! Watch out for the explosions though
+
 ## Altimeter
 
 * Visually shows current height
