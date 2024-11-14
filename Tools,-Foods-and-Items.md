@@ -133,6 +133,11 @@
 * Pancakes with honey, chocolate or syrup will give a short speed effect when eaten
 * You can also insert a pancake in a jukebox for some sick tunes!
 
+## Music Discs
+
+* One can be obtained by one shotting a creeper with a cannonball
+* The other is a pancake
+
 ## Flax
 
 * Flax seeds can be rarely found in chests (most noticeably the pillager outpost chest), sold by the wandering trader or obtained through wild flax
