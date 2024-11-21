@@ -1,4 +1,4 @@
-## Welcome to the Supplementaries wiki!
+## Welcome to the official Supplementaries wiki!
 
 ![](https://i.imgur.com/HZOe56b.png)
 
