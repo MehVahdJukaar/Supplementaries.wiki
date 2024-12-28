@@ -1,6 +1,6 @@
 # Amendments
 
-This section is dedicated to the Amendments mod (get it [here](https://legacy.curseforge.com/minecraft/mc-mods/amendments))
+This section is dedicated to the **Amendments mod** (get it [here](https://legacy.curseforge.com/minecraft/mc-mods/amendments))
 The reason why its wiki is being kept here is purely practical.
 
 Following will be a list of features divided by block to which they have been added
