@@ -221,7 +221,7 @@
 * Can be placed against a ceiling, on a fence or wall or next to an already placed rope
 * Just like scaffolding they can only go that far out horizontally from their closest support until they are no longer supported
 * Vertical ropes have no hitbox and can be climbed
-* Horizontal ropes do have a hitbox and can be walked on, albeit at a slower paste. Your screen will also wobble as you try to balance on them
+* Horizontal ropes do have a hitbox and can be walked on, albeit at a slower pace. Your screen will also wobble as you try to balance on them
 * Can be broken by a projectile. Doing so or breaking them will also break connected ropes which are being supported. 
 * Shearing a rope will make remove its bottom connection
 * Placing a rope against an existing vertical one will result in the rope getting extended downwards, pushing all blocks that are attached to the bottom most rope
