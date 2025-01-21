@@ -235,7 +235,7 @@ To remove a custom tarde simply place a json file in its location with the follo
 ```
 
 ### Flute Songs
-* This folder contains all the songs that will be added to the flute song list
+* This folder contains all the songs that will be added to the flute song list (you can view the mod builtin one to see all the existing songs)
 * To add new ones I advise against doing it manually and instead you can register your noteblocks contraptions ingame using the `/supplementaries record` command
 * To do so just type `/supplementaries record start`. This one can also be followed by an instrument list to limit the recording to said instruments.
 * Once the song has played just type `/supplementaries record stop [name]` where `[name]` is the file name you want to save it to. Here you also have an optional parameter to speed it up by a certain amount. 
