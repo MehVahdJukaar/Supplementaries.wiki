@@ -148,18 +148,23 @@ You can also add biome variant trades as follows (1.21+):
 {
   "type": "villager_type_variant",
   "default": {
+     "type": "simple",
      //... trade content, same as above
+     
   }
   "trades_per_type":{
     "minecraft:desert":{
+       "type": "simple"
        // another trade content
     },
     "minecraft:jungle":{
+       "type": "simple"
        // another trade content
     }
   }
 
-}```
+}
+```
 
 ### Removing Custom Villager Trades
 
