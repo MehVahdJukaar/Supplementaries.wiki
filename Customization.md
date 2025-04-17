@@ -166,6 +166,8 @@ You can also add biome variant trades as follows (1.21+):
 }
 ```
 
+Supplementaries also adds other trade types, best way to tackle this is to just have a look at the mod data files and its own builtin trades [here ](https://github.com/MehVahdJukaar/Supplementaries/tree/master/common/src/main/resources/data/supplementaries/moonlight/villager_trades/red_merchant)for example.
+
 ### Removing Custom Villager Trades
 
 To remove a custom tarde simply place a json file in its location with the following content. This is very similar to how it's done for other data files for vanilla datapacks entries.
