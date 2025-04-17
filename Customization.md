@@ -142,6 +142,25 @@ Here only first 3 parameters are required, rest is optional.
 }
 ```
 
+You can also add biome variant trades as follows (1.21+):
+
+``` json
+{
+  "type": "villager_type_variant",
+  "default": {
+     //... trade content, same as above
+  }
+  "trades_per_type":{
+    "minecraft:desert":{
+       // another trade content
+    },
+    "minecraft:jungle":{
+       // another trade content
+    }
+  }
+
+}```
+
 ### Removing Custom Villager Trades
 
 To remove a custom tarde simply place a json file in its location with the following content. This is very similar to how it's done for other data files for vanilla datapacks entries.
