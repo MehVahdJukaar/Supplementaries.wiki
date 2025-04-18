@@ -127,6 +127,7 @@ Maps will now show biome and block colours for all blocks tagged as "supplementa
 
 * Inserting a Pancake into a Jukebox will play a new tune, Pancake Music (Credits to STiiX)
 * Added a new Bomb themed painting
+* You can dispense bundle and quiver content with a dispenser
 * Shulker Shells can be worn in the head slot
 * Flower pots can how be hanged from the ceiling
 * Notch apples can now be... unenchanted??
