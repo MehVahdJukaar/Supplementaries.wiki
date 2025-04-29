@@ -65,6 +65,9 @@ Vanilla data objects (check official wiki for more in depth explanation):
 * This one is obvious but if you've never seen them before just letting you know that recipes and loot tables (from any mod) can be added and configured with datapacks
 * By overriding or changing a loot tables you can alter what mobs drops and what is found in chests including stuff added by supplementaries. Here to check `/data/[mod_id]/loot_tables/` folder
 
+### Worldgen Features
+* This one is tricky and i heavily recommend checking out the official wikis. 
+* The TLDR to disable a feature or strcture is the following: To disable it you could either overide the tag of biomes where they spawn, override the feature/structure json with a NO-OP one, add an always false forge/fabric load conditions to those jsons. 
 
 Supplementaries unique data objects:
 
