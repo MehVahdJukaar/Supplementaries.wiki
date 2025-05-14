@@ -4,12 +4,6 @@ Note that some of theres features were moved to the Amendments mod. Refer to the
 They will also remain here as they are relevant for older versions
 
 
-## Wall Lanterns
-
-* Vanilla and modded lanterns can now be placed on walls!
-* Wall lanterns are animated and will swing if they are hit by an entity
-* Animation and fancy renderer can be disabled and replaced with a static block model in the config. This could give a very slight fps boost (this option is also always on when looking at them at a certain distance)
-
 ## Custom Map Markers
 
 * You can now place some new markers on maps. To do so just click with a map on one of the required blocks.
@@ -24,9 +18,6 @@ Maps will now show biome and block colours for all blocks tagged as "supplementa
 
 ## Mob Head Tweaks
 
-* Candles can be placed ontop of mob heads
-* Mob heads can be stacked ontop of eachother
-* Changed the default skull sound to be the same as the bone block one
 * Wearing a mob head will give you the spectator effect that you usually get when spectating them
 * Extra ones have been added aswell such as for enderman head, skeleton, dragon and piglin
 
@@ -62,22 +53,12 @@ Maps will now show biome and block colours for all blocks tagged as "supplementa
 * Placeable book and quill can also be enabled in the configs but will require shift clicking to place
 * Enchanted books can display with their enchant glint. This also can be enabled in the configs. This features also has support for Enchanted Books Redesign mod
 
-## Ceiling Banners
-
-* Banners can be placed on the bottom of a block
-* They can also be attached directly to horizontally placed ropes
-
 ## Quiver Skeletons
 
 * Skeletons can now rarely spawn equipped with quiver.
 * This depends on difficulty similar to enchanted armor on them so you will not see them on easy or peaceful and only after a while on normal
 * Skeletons with quivers are able to shoot a variety of random tipped arrows. This also applies to strays which will still also apply slowness ontop.
 * When killed they have a high chance to drop their quiver complete with its content. This is one of 2 ways to obtain a quiver
-
-## Bell Chain Ringing
-
-* One can now interact with a set of chains or ropes attached to the bottom of a bell. Doing so will ring the bell itself
-* Bells will also visually connect to those chains and ropes. Currently Doesn't work with Flywheel installed
 
 ## Enderman head
 
