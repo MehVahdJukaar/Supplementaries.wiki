@@ -80,6 +80,12 @@
 * Once packed only you and the recipient will be able to open it and access its content
 * Comes in 16 + 1 colors
 
+## Sliding Block
+
+* Can be pushed with right click
+* If pushed on ice it will keep on moving
+* If pushed on soap it will change direction randomly
+
 ## Ash
 
 * When a block is burned by fire it will have a change to create one of more ash layer, depending in its flammability
