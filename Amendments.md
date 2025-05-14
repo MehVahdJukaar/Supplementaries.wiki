@@ -78,6 +78,12 @@ Following will be a list of features divided by block to which they have been ad
 * Candle will leave a wax overlay on the skull
  
 
+## Bell Chain Ringing
+
+* One can now interact with a set of chains or ropes attached to the bottom of a bell. Doing so will ring the bell itself
+* Bells will also visually connect to those chains and ropes.
+
+
 ## Brewing Stands
 
 * Now will have their potion bottles colored according to what they are holding
