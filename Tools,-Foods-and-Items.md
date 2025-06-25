@@ -32,6 +32,7 @@
 * Makes confetti. Fun!
 * Can be placed on your head for a party hat
 * Creepers can also wear them! Watch out for the explosions though
+* Shift to place one layer on the ground
 
 ## Cannon Boats
 * A cannon on a boat. What else do you want?
