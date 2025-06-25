@@ -33,6 +33,11 @@
 * Can be placed on your head for a party hat
 * Creepers can also wear them! Watch out for the explosions though
 
+## Cannon Boats
+* A cannon on a boat. What else do you want?
+* Press Ctrl to fire while driving or space to enter maneuver mode
+* Illagers on a cannon boat will be able to use it and shoot stuff at you!
+
 ## Altimeter
 
 * Visually shows current height
@@ -40,7 +45,7 @@
 * Custom ones can be added aswell by following same convention as the ones already added
 * Right clicking will show y level
 * By default texture scrolls 1 pixel up every 4 blocks
-* Animation cam be made smoother in confgs
+* Animation cam be made smoother in configs
 
 ## Slice Maps
 
