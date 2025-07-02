@@ -272,6 +272,9 @@ To remove a custom tarde simply place a json file in its location with the follo
 * You can now open that file and edit the "weight" parameter which determines the frequency of that song when being selected by a flute
 * Now the only thing left to do is to take that file and add it to the `data/[your datapack namespace]/flute_songs/` folder in your of your datapack.
 * Addotionally you can also convert `MIDI` songs to this format using the `midi_converter.py` script located in that folder in the mod files. Note that the song already needs to have some reasonably sized quantized time interval to play at a reasonable speed ingame
+ 
+### Placeable Blooks definitions and Mob head shaders
+Check out their respective folders in the mod resource/data pack
 
 ### Captured Mobs Properties
 * This folder contains information on how various mobs should be treated when captured by cages and jars
