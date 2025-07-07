@@ -84,8 +84,8 @@
 * Can also be used directly on all those in world
 * Can clean dyed armor items
 * Can be used on copper like blocks to clean away any waxing and oxidation in one use
-* Can be used on pets and sheeps to un wash them
-* Can also wash away blackboards, antique globes and maps, sticky pistons and tipped spikes
+* Can be used on pets, sheeps, slimes and withers to wash them
+* Can also wash away blackboards, antique globes and maps, sticky pistons and tipped spikes and others
 
 ## Bomb & Blue Bomb
 
