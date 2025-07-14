@@ -125,7 +125,7 @@ Here only first 3 parameters are required, rest is optional.
 
 ``` json
 {
-  "type": "simple"
+  "type": "simple",
   "offer": {
     "id": "minecraft:stone",
     "Count": 1
