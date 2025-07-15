@@ -181,6 +181,15 @@ To remove a custom tarde simply place a json file in its location with the follo
 }
 ```
 
+To remove all trades of a level use the type `remove_all_non_data` (only in newer versions)
+
+``` json
+{
+  "type": "remove_all_non_data",
+  "level": 2
+}
+```
+
 
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
