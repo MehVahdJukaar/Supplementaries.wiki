@@ -190,6 +190,9 @@ To remove all trades of a level use the type `remove_all_non_data` (only in newe
 }
 ```
 
+### Custom placeable books
+
+You can add modded books to placeable ones and even give them custom models. To do so youll need a data file and a resource pack files. The 2 folders are the datapack registry folder `supplementaries/placeable_books` and the resource pack folder `placeable_books_visuals`. You can check out the mod own data and resource pack for examples.
 
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
