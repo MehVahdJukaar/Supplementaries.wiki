@@ -58,9 +58,9 @@
 
 ## Flute
 
-* Can be played to summon nearby non sitting owned pets to the player
-* Can be bound to a specific pet (or horse) by clicking it on the animal in question
-* A bounded flute will only call the pet that it was bound to
+
+* Can be bound to pets (or horses) by clicking it on the animal in question
+* Can be played to summon nearby non sitting bound pets to the player
 * When used will play a random song from a selected list
 * Extra songs can be easily recorded with the /supplementaries record command and can be added with a datapack. Check out the Customisation section for more info
 * If renamed to the name of an existing song it will play that all the time. Check customization section for more
