@@ -72,6 +72,7 @@
 * Can be placed on Ropes
 * Come in all colors
 * Will swing in the wind
+* Alternatively can be placed on walls and ceilings
 
 ## Present
 
