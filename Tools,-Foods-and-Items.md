@@ -19,7 +19,7 @@
 * Can also be placed in a curio slot
 * Can hold up to 7 stacks of different arrows
 
-## Lunch Box
+## Lunch Basket
 
 * Can hold any food item, up to 9 stacks of them
 * Press Right Click to open/close the item
