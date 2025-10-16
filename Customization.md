@@ -335,3 +335,27 @@ Check out their respective folders in the mod resource/data pack
 * "amount" (optional) : amount of fluid
 * "replace_with" (optional) : BlockState codec for replacing state. Useful if you have a block that can provide a fluid just once, for example a waterlogged block could become non waterlogged once water is extracted. omit to leave as is
 
+Example json for 1.20.1
+```json
+{
+    "target": {
+        "predicate_type": "minecraft:blockstate_match",
+        "block_state": {
+            "Name": "minecraft:redstone_lamp",
+            "Properties": {
+                "lit": "true"
+            }
+        }
+    },
+    "item": {
+        "id": "minecraft:glowstone_dust",
+        "Count": 1
+    },
+    "replace_with": {
+        "Name": "minecraft:redstone_lamp",
+        "Properties": {
+            "lit": "false"
+        }
+    }
+}
+```
