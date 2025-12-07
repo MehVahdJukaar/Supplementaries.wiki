@@ -331,7 +331,7 @@ Check out their respective folders in the mod resource/data pack
 * They have the following codec:
 * "target" : RuleTest codec for target condition (block behind). can include randomness if using the proper one
 * "item" (exclusive with "fluid") : ItemStack codec for output item
-* "fluid" (exclusive with "item") : SoftFluidStack codec for output fluid ("id", "amount", "components" keys on 1.21.1)
+* "fluid" (exclusive with "item") : SoftFluidStack codec for output fluid ("id", "count", "components" keys on 1.21.1, "id, "Count", "tag" in 1.20.1, exactly like items are always serialized)
 * "replace_with" (optional) : BlockState codec for replacing state. Useful if you have a block that can provide a fluid just once, for example a waterlogged block could become non waterlogged once water is extracted. omit to leave as is
 
 Example json for 1.20.1
