@@ -192,7 +192,7 @@ To remove all trades of a level use the type `remove_all_non_data` (only in newe
 
 ### Custom placeable books
 
-You can add modded books to placeable ones and even give them custom models. To do so youll need a data file and a resource pack files. The 2 folders are the datapack registry folder `supplementaries/placeable_books` and the resource pack folder `placeable_books_visuals`. You can check out the mod own data and resource pack for examples.
+You can add modded books to placeable ones and even give them custom models depending on the itemstack components too or even randomization. To do so youll need a data file and a resource pack files. The 2 folders are the datapack registry folder `supplementaries/placeable_books` and the resource pack folder `placeable_books_visuals`. You can check out the mod own data and resource pack for examples.
 
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
@@ -324,6 +324,22 @@ Check out their respective folders in the mod resource/data pack
   "tick_mode": "client"
 }
 ```
+
+
+### Mob Head Shaders
+These are found in the `mob_head_effects` RESOURCE PACK folder (yes not datapack one)
+Here is what one of those could look like. Note that the shader that's defined here is a post shader in the post shaders folder. The defined entities are what give the shader while in spectator while the item will apply it when worn.
+```json
+{
+  "items": [
+    "minecraft:piglin_head"
+  ],
+  "entity_types": [
+    "minecraft:piglin",
+    "minecraft:piglin_brute"
+  ],
+  "shader": "supplementaries:glitter"
+}```
 
 ### Faucet Interactions
 * Can be found in the `faucet_interactions` directory
