@@ -329,6 +329,7 @@ Check out their respective folders in the mod resource/data pack
 ### Mob Head Shaders
 These are found in the `mob_head_effects` RESOURCE PACK folder (yes not datapack one)
 Here is what one of those could look like. Note that the shader that's defined here is a post shader in the post shaders folder. The defined entities are what give the shader while in spectator while the item will apply it when worn.
+
 ```json
 {
   "items": [
@@ -339,7 +340,9 @@ Here is what one of those could look like. Note that the shader that's defined h
     "minecraft:piglin_brute"
   ],
   "shader": "supplementaries:glitter"
-}```
+}
+```
+
 
 ### Faucet Interactions
 * Can be found in the `faucet_interactions` directory
