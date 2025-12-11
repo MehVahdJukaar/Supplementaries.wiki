@@ -325,25 +325,6 @@ Check out their respective folders in the mod resource/data pack
 }
 ```
 
-
-### Mob Head Shaders
-These are found in the `mob_head_effects` RESOURCE PACK folder (yes not datapack one)
-Here is what one of those could look like. Note that the shader that's defined here is a post shader in the post shaders folder. The defined entities are what give the shader while in spectator while the item will apply it when worn.
-
-```json
-{
-  "items": [
-    "minecraft:piglin_head"
-  ],
-  "entity_types": [
-    "minecraft:piglin",
-    "minecraft:piglin_brute"
-  ],
-  "shader": "supplementaries:glitter"
-}
-```
-
-
 ### Faucet Interactions
 * Can be found in the `faucet_interactions` directory
 * Can be used to define custom behavior to extract fluid or items from the block behind a faucet
@@ -377,3 +358,36 @@ Example json for 1.20.1
     }
 }
 ```
+
+### Mob Head Shaders
+These are found in the `mob_head_effects` RESOURCE PACK folder (yes not datapack one)
+Here is what one of those could look like. Note that the shader that's defined here is a post shader in the post shaders folder. The defined entities are what give the shader while in spectator while the item will apply it when worn.
+
+```json
+{
+  "items": [
+    "minecraft:piglin_head"
+  ],
+  "entity_types": [
+    "minecraft:piglin",
+    "minecraft:piglin_brute"
+  ],
+  "shader": "supplementaries:glitter"
+}
+```
+
+### Flower Box Models
+With this feature you can add custom models for plants that go in flower box. Both when normal mode or simple mode is enabled (tall flowers only).
+Note that to add a new plant to flower boxes, its item should also be tagged as `supplementaries:flower_box_tall_plantable` or `supplementaries:flower_box_plantable`.
+
+Here is an example json.
+Note that `items` can be a list too.
+
+```json
+{
+  "items": "minecraft:sugar_cane",
+  "small_model": "supplementaries:special_models/plants/sugar_cane",
+  "big_model": "supplementaries:special_models/plants/simple/sugar_cane"
+}
+```
+
