@@ -377,7 +377,7 @@ Here is what one of those could look like. Note that the shader that's defined h
 ```
 
 ### Flower Box Models
-With this feature you can add custom models for plants that go in flower box. Both when normal mode or simple mode is enabled (tall flowers only).
+Found inside `flower_box_plants` RESOURCE PACK folder, these jsons allow you to add custom models for plants that go in flower boxes, both when normal mode or simple mode is enabled (tall flowers only).
 Note that to add a new plant to flower boxes, its item should also be tagged as `supplementaries:flower_box_tall_plantable` or `supplementaries:flower_box_plantable`.
 
 Here is an example json.
