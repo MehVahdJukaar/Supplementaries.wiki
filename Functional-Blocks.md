@@ -24,6 +24,7 @@
 * Has 3 aiming mode: parabolic 1, parabolic 2 and manual aim. Switch between them using _Space Bar_
 * Press _Left Click_ to fire, `Right Click` to hide the trajectory lines
 * Exit the mode with _E_, _Shift_ or _Esc_
+* Can be rotated smoothly with a turn table (1.21.1)
 
 ## Cannonball
 
