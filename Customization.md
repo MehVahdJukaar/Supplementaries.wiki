@@ -327,7 +327,6 @@ Check out their respective folders in the mod resource/data pack
   },
   "tick_mode": "client"
 }
-
 ```
 
 ### Mob Head Shaders
