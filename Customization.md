@@ -316,47 +316,18 @@ Check out their respective folders in the mod resource/data pack
     "chance": 0.01
   },
   "allowed_in":{
+    "cage": {
+      "allow": true,
+      "only_baby": false
+    },
     "jar": {
       "allow":true,
       "only_baby": false
     }
-  }
+  },
   "tick_mode": "client"
 }
-```
 
-### Faucet Interactions
-* Can be found in the `faucet_interactions` directory
-* Can be used to define custom behavior to extract fluid or items from the block behind a faucet
-* They have the following codec:
-* "target" : RuleTest codec for target condition (block behind). can include randomness if using the proper one
-* "item" (exclusive with "fluid") : ItemStack codec for output item
-* "fluid" (exclusive with "item") : SoftFluidStack codec for output fluid ("id", "count", "components" keys on 1.21.1, "id, "Count", "tag" in 1.20.1, exactly like items are always serialized)
-* "replace_with" (optional) : BlockState codec for replacing state. Useful if you have a block that can provide a fluid just once, for example a waterlogged block could become non waterlogged once water is extracted. omit to leave as is
-
-Example json for 1.20.1
-```json
-{
-    "target": {
-        "predicate_type": "minecraft:blockstate_match",
-        "block_state": {
-            "Name": "minecraft:redstone_lamp",
-            "Properties": {
-                "lit": "true"
-            }
-        }
-    },
-    "item": {
-        "id": "minecraft:glowstone_dust",
-        "Count": 1
-    },
-    "replace_with": {
-        "Name": "minecraft:redstone_lamp",
-        "Properties": {
-            "lit": "false"
-        }
-    }
-}
 ```
 
 ### Mob Head Shaders
