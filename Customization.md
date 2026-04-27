@@ -329,6 +329,22 @@ Check out their respective folders in the mod resource/data pack
 }
 ```
 
+### Soap Cleaning
+
+These are found inside `data/[èack namespace]/colored_sets` and can define behavior of color sets. mostly used by soap. Note that these are just overrides as the existing color set logic already groups most items and blocks correctly automatically.
+
+Example json:
+
+```json
+{
+  "id": "suppsquared:sack",
+  "colors": {
+    "default": "supplementaries:sack"
+  },
+  "replace": false
+}
+``` 
+
 ### Mob Head Shaders
 These are found in the `mob_head_effects` RESOURCE PACK folder (yes not datapack one)
 Here is what one of those could look like. Note that the shader that's defined here is a post shader in the post shaders folder. The defined entities are what give the shader while in spectator while the item will apply it when worn.
