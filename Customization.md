@@ -6,6 +6,9 @@ There are 2 main ways to configure this and any other mod and you should be fami
 * Texturepacks/ Datapacks
 
 
+Struggling? Try using [Nautilus Studio](https://www.curseforge.com/minecraft/mc-mods/packs-editor), an ingame IDE that allows you to create datapacks and resource packs.
+
+
  Here is explained how to do it
 
 # Configs
