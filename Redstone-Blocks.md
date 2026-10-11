@@ -23,6 +23,22 @@
 * A signal takes 1 game tick to travel through a relayer
 * Useful to power an array of Crystal Displays or other similar blocks as multiple relayer chains can be stacked next to eachother without interfering
 
+## Grouper
+
+* An automation redstone block that compares what is on its two sides and outputs a signal from its back.
+* It has two kind of matches: a strong one and a weak one giving weak and strong power respectively.
+* A strong match gives full power (15). It happens when the two blocks are exactly identical, blockstate included
+* A weak match gives half power (7). It happens when the two are the same block but in a different state, like two
+  stairs facing different ways, a lit and an unlit furnace or crops at different ages
+* This lets you tell apart "same block" from "exact same block" just by reading the signal strength. Use the weak one to
+  group things loosely and the strong one when you need a precise match
+* If neither of its sides has a full face towards it, it compares the entities in those two spaces instead
+* For entities a weak match is the same entity type: two dropped items, two cats, two villagers
+* A strong match needs them to be the same thing: dropped items and item frames with the same item, mobs of the same
+  variant or sheep color, villagers with the same profession
+* Named mobs only strongly match mobs with the same name, and a baby never strongly matches an adult
+* Only looks at the first 16 entities on each side
+
 ## Spring Launcher 
 
 * When activated it extends like a piston and will propel any entities that lie ontop of it in the direction it's moving, twice as far as the vanilla piston-slime block setup. 

@@ -25,6 +25,7 @@
 * Press _Left Click_ to fire, `Right Click` to hide the trajectory lines
 * Exit the mode with _E_, _Shift_ or _Esc_
 * Can be rotated smoothly with a turn table (1.21.1)
+* You can climb inside one! _Shift Right Click_ its muzzle with an empty hand while cannon has no ammo
 
 ## Cannonball
 
@@ -81,6 +82,14 @@
 * When interacting with its gui you can choose a player to which it will be adressed to as well as a small description
 * Once packed only you and the recipient will be able to open it and access its content
 * Comes in 16 + 1 colors
+
+## Pigñata
+
+* Hangs if placed under a block, otherwise it just sits on the floor
+* Can be tied to a lead
+* Right click it with an item to stuff it. Holds 9 stacks. Can be filled by hoppers
+* Bursts after 10 damage, dropping all its content. Fall damage counts too
+* Slowly heals over time
 
 ## Sliding Block
 
