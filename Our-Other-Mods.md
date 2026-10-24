@@ -2,7 +2,23 @@ Be sure to check these mods out to enhance your Supplementaries experience even 
 All of these are companion mods meant to work well together as they were all originally content that could have been put into supplementaries.
 Instead, as each of them had a distinct enough theme they have been made into a separate mod for ease of use.
 
+## Amendments
 
+https://www.curseforge.com/minecraft/mc-mods/amendments
+
+Vanilla blocks tweaks and improvements. Lots of these used to be in Supplementaries. Check what it does before grabbing
+a separate mod for one of these, you probably dont need it
+
+* Wall lanterns that swing with physics
+* Cauldrons that hold any liquid, mix potions and dyes and boil stews
+* Hanging signs that hold items and swing
+* Carpets on stairs and slabs
+* Stacked cakes and mob heads, candles on skulls
+* Ceiling banners and hanging flower pots
+* Throwable fire charges, 3D snowballs and fireballs
+* Fences connecting to walls and bars
+
+Full list [here](https://github.com/MehVahdJukaar/Supplementaries/wiki/Amendments)
 
 ## Sleep Tight 
 https://www.curseforge.com/minecraft/mc-mods/sleep-tight

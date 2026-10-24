@@ -11,6 +11,7 @@
 * [Tweaks](https://github.com/MehVahdJukaar/Supplementaries/wiki/Tweaks)
 * [World and Entities](https://github.com/MehVahdJukaar/Supplementaries/wiki/World-and-Entities)
 * [Mod Integration](https://github.com/MehVahdJukaar/Supplementaries/wiki/Mod-Integration)
+* [Amendments](https://github.com/MehVahdJukaar/Supplementaries/wiki/Amendments)
 * [Our Other Mods](https://github.com/MehVahdJukaar/Supplementaries/wiki/Our-Other-Mods)
 
 ### Configs

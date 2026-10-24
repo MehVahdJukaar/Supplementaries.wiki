@@ -13,6 +13,7 @@ Following will be a list of features divided by block to which they have been ad
 * Animation and fancy renderer can be disabled and replaced with a static block model in the config. This could give a very slight fps boost (this option is also always on when looking at them at a certain distance)
 * Lanterns will have a unique animation when in first or third person
 * Works with any modded lantern and is controlled by a tag
+* Ceiling lanterns can fall if their support is broken
 
 
 ## Cauldrons
@@ -26,6 +27,8 @@ Following will be a list of features divided by block to which they have been ad
 * Stepping into a splash or lingering potion cauldron will apply that potion
 * Improved model with Translucency and Ambient Occlusion
 * Can be used to brew stews. Just throw the correct ingredients into a boiling water cauldron
+* Water can be dyed bedrock style. Dyed water can be mixed too
+* Will connect to fences
 
 
 ## Lecterns
@@ -76,6 +79,7 @@ Following will be a list of features divided by block to which they have been ad
 * Can be stacked. Works with ANY skull in any combination
 * Can have candles placed ontop
 * Candle will leave a wax overlay on the skull
+* You can put more than one candle on each
  
 
 ## Bell Chain Ringing
@@ -97,3 +101,44 @@ Following will be a list of features divided by block to which they have been ad
 ## Tripwire Hook
 
 * Can hold tools when you shift click on one
+
+## Fire Charges
+
+* Can be thrown! They also have gravity now
+* Adds Dragon Charges, a dragon breath version of them
+* Dispensers shoot these instead of blaze charges
+* Fireballs have their own explosion particles and set stuff on fire on hit
+* Can optionally be deflected by punching them
+
+## Projectiles
+
+* Snowballs, fireballs and charges render in 3D and tumble in the air
+* Ghast and dragon fireballs leave a particle trail
+* Snowballs freeze entities they hit
+* Dragon breath particles are now emissive
+* Crossbows show the color of loaded tipped arrows
+
+## Signs
+
+* Have a pixel consistent model and texture. Also renders way faster since they are a block model now
+* Sign text is a bit brighter so it's easier to read
+* Fences, walls, panes and bars connect to wall signs attached to them
+
+## Fences
+
+* Connect to walls, panes and iron bars
+* Wooden fences connect to nether brick fences
+
+## Torches
+
+* Set mobs on fire when you hit them with one
+* Torches and lanterns have a unique holding animation. Same for Supplementaries candle holders
+
+## Misc
+
+* Hotbar selected slot animates to its new position
+* Villager trade buttons style now matches other vanilla ones
+* Campfire smoke stops if there's a solid block above it (off by default)
+* Blocks can be dyed by clicking on them with dye (off by default)
+* Riding entities don't suffocate (off by default)
+* Pets following you teleport along with you right away (ender pearls, chorus fruit, /tp)
