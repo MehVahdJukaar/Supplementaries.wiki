@@ -134,6 +134,11 @@ Following will be a list of features divided by block to which they have been ad
 * Set mobs on fire when you hit them with one
 * Torches and lanterns have a unique holding animation. Same for Supplementaries candle holders
 
+## Held Containers
+
+* Picked up items go into the bundle, shulker box or modded container you hold in your offhand (configurable)
+* Can be blacklisted with the `amendments:held_pickup_blacklist` tag
+
 ## Misc
 
 * Hotbar selected slot animates to its new position
@@ -142,3 +147,4 @@ Following will be a list of features divided by block to which they have been ad
 * Blocks can be dyed by clicking on them with dye (off by default)
 * Riding entities don't suffocate (off by default)
 * Pets following you teleport along with you right away (ender pearls, chorus fruit, /tp)
+* Axolotl buckets show the color of the axolotl inside. Turned off when Quark is installed since it does the same
