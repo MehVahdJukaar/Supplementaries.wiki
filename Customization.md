@@ -334,7 +334,9 @@ Check out their respective folders in the mod resource/data pack
 
 ### Soap Cleaning
 
-These are found inside `data/[èack namespace]/colored_sets` and can define behavior of color sets. mostly used by soap. Note that these are just overrides as the existing color set logic already groups most items and blocks correctly automatically.
+These are found inside `data/[pack namespace]/color_sets` and can define behavior of color sets. mostly used by soap.
+Note that these are just overrides as the existing color set logic already groups most items and blocks correctly
+automatically.
 
 Example json:
 
