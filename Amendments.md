@@ -29,6 +29,8 @@ Following will be a list of features divided by block to which they have been ad
 * Can be used to brew stews. Just throw the correct ingredients into a boiling water cauldron
 * Water can be dyed bedrock style. Dyed water can be mixed too
 * Will connect to fences
+* Potion cauldrons have their own texture
+* Dripstone fills lava cauldrons one layer at a time, like water (off by default)
 
 
 ## Lecterns
@@ -64,6 +66,7 @@ Following will be a list of features divided by block to which they have been ad
 
 * Can be stacked by placing two ontop of eachother. Works with ANY cake
 * Vanilla cakes can also be rotated
+* Can be eaten from any side
  
 
 ## Lilypads
@@ -113,6 +116,9 @@ Following will be a list of features divided by block to which they have been ad
 ## Projectiles
 
 * Snowballs, fireballs and charges render in 3D and tumble in the air
+* Supplementaries slimeballs are 3D too
+* Snowballs leave a trail of snowflakes
+* Environmental mud balls can be 3D too (off by default)
 * Ghast and dragon fireballs leave a particle trail
 * Snowballs freeze entities they hit
 * Dragon breath particles are now emissive
@@ -132,6 +138,8 @@ Following will be a list of features divided by block to which they have been ad
 ## Torches
 
 * Set mobs on fire when you hit them with one
+* Also works from the offhand when attacking with a sword (off by default)
+* Held torches can show a little flame on top (off by default)
 * Torches and lanterns have a unique holding animation. Same for Supplementaries candle holders
 
 ## Held Containers
@@ -142,9 +150,12 @@ Following will be a list of features divided by block to which they have been ad
 ## Misc
 
 * Hotbar selected slot animates to its new position
+* Bubble columns go up through copper grates and similar blocks
+* Treading water animationn when on the water surface, preveiting vanilla jump in water from surface jank
 * Villager trade buttons style now matches other vanilla ones
 * Campfire smoke stops if there's a solid block above it (off by default)
 * Blocks can be dyed by clicking on them with dye (off by default)
 * Riding entities don't suffocate (off by default)
 * Pets following you teleport along with you right away (ender pearls, chorus fruit, /tp)
+* Smart pickup despawn: mobs that pickup items will despawn and drop their item after a while. Can improve performance
 * Axolotl buckets show the color of the axolotl inside. Turned off when Quark is installed since it does the same
