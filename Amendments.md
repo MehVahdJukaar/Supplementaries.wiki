@@ -156,6 +156,7 @@ Following will be a list of features divided by block to which they have been ad
 * Campfire smoke stops if there's a solid block above it (off by default)
 * Blocks can be dyed by clicking on them with dye (off by default)
 * Riding entities don't suffocate (off by default)
+* Experimental settings warning is skipped when creating or loading a world
 * Pets following you teleport along with you right away (ender pearls, chorus fruit, /tp)
 * Smart pickup despawn: mobs that pickup items will despawn and drop their item after a while. Can improve performance
 * Axolotl buckets show the color of the axolotl inside. Turned off when Quark is installed since it does the same
