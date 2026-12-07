@@ -195,7 +195,63 @@ To remove all trades of a level use the type `remove_all_non_data` (only in newe
 
 ### Custom placeable books
 
-You can add modded books to placeable ones and even give them custom models depending on the itemstack components too or even randomization. To do so youll need a data file and a resource pack files. The 2 folders are the datapack registry folder `supplementaries/placeable_books` and the resource pack folder `placeable_books_visuals`. You can check out the mod own data and resource pack for examples.
+* Lets you make any item placeable as a book, and choose how it looks
+* You need 2 files: a data file for the item and a resource pack file for the models
+* The data file goes in `data/[datapackname]/supplementaries/placeable_books`
+* The visuals file goes in `assets/[packname]/placeable_books_visuals`
+* Take a look at the built-in pack for more examples
+
+Data file example:
+
+``` json
+{
+ "item": "minecraft:book",
+ "horizontal": true,
+ "enchant_power": 0.25,
+ "book_visuals": "supplementaries:normal_book"
+}
+```
+
+* `item` is the item that becomes placeable
+* `book_visuals` is the name of the visuals file to use
+* `horizontal` is optional. True makes the book lie flat in a pile, false makes it stand up. Default is false
+* `enchant_power` is optional. How much the book counts as a bookshelf for enchanting tables. Default is 0
+
+Visuals file example:
+
+``` json
+{
+ "variants": [
+  {
+   "item_components": {
+    "supplementaries:antique_ink": {}
+   },
+   "models": [
+    {
+     "model": "supplementaries:special_models/block/books/book_tattered",
+     "color": "brown"
+    }
+   ]
+  },
+  {
+   "models": [
+    {
+     "model": "supplementaries:special_models/block/books/book_written",
+     "color": "brown"
+    }
+   ]
+  }
+ ]
+}
+```
+
+* The first variant whose `item_components` match the item is used. Leave them out on the last one to catch everything
+  else
+* `models` is a list. If it has more than one, one is picked for each book in the pile
+* `model` is the model of the book
+* `color` is optional. A dye color or a hex number. It is used to avoid putting clashing colors next to each other
+* `neighbor_hue_shift` is optional. How different the color of the book below can be. Lower is pickier. Default is 1
+* `has_glint` is optional. Gives the book the enchantment glint
 
 ### Map Markers
 * This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
