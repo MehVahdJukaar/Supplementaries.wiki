@@ -35,7 +35,10 @@ As with any other mod you can change the mod textures and models with a texture 
 
 - Add new Soft Fluid textures in the /soft_fluid folder to then use for your custom fluids definitions that you can add with datapacks
 - Add custom models for Wall Lanterns for any of your modded lanterns so that their wall stand will look just like you want. To do so you will simply have to add a model json file and a texture file in your resource pack `/blocks/wall_lanterns` folder. Note that the path of your model json has to match the id of the lantern you want to apply this model for so for example `byg:criptic_lantern` would be in `/blocks/wall_lanterns/byg/criptic_lantern.json`
-- Add custom globe colors. To do so head to the `/entity/globes/palettes` folder and there you'll be able to add a single palette file for each dimension of your choice (using the dimension id for their file name, replacing ":" with ".". Note that the amount of colors they contain must follow the same order and have the same length
+- Add custom globe colors. To do so head to the `textures/entity/globes/palettes` folder and add a png palette for each
+  dimension of your choice. The file name is the dimension id with "." instead of ":", for example
+  `twilight_forest.twilight_forest.png`. The png is a strip of 13 colors, read left to right then top to bottom. See the
+  `readme.txt` in that folder for what each color is used for
 
 # Datapack
 
@@ -66,7 +69,8 @@ Vanilla data objects (check official wiki for more in depth explanation):
 
 ### Recipes and Loot Tables
 * This one is obvious but if you've never seen them before just letting you know that recipes and loot tables (from any mod) can be added and configured with datapacks
-* By overriding or changing a loot tables you can alter what mobs drops and what is found in chests including stuff added by supplementaries. Here to check `/data/[mod_id]/loot_tables/` folder
+* By overriding or changing a loot tables you can alter what mobs drops and what is found in chests including stuff
+  added by supplementaries. Here to check `/data/[mod_id]/loot_table/` folder
 
 ### Worldgen Features
 * This one is tricky and i heavily recommend checking out the official wikis. 
@@ -74,124 +78,77 @@ Vanilla data objects (check official wiki for more in depth explanation):
 
 Supplementaries unique data objects:
 
+### Villager Trades
 
-### Custom Structure Maps Trades
-* Located in `data/structure_maps` or `data/minecraft/moonlight/villager_trades/[villager profession]` (1.20+) folder, these json allow you to define custom villager trades that lead to specific structures
-* Here is an example json. Only the first parameter is needed as the others are optional and will default to reasonable values
-* The `MapMarker` parameter represend an id of a registered Map Marker, either vanilla or custom. See below
+* Trades are vanilla data driven trades
+* Each trade is a file in `data/[datapackname]/villager_trade/[profession]/[name].json`
+* To add the trade to a villager, list it in a tag in `data/minecraft/tags/villager_trade/[profession]/level_[1-5].json`
+* The wandering trader uses `data/minecraft/tags/villager_trade/wandering_trader/common.json`
+* To remove a trade, remove it from the tag with a tag file that has `replace` set to true
+* Take a look at the built-in pack for more examples
 
-1.20+
-Only first 3 param are needed. Rest is optional. Names are self explicative.
-Note that structure can be structure id, tag (#) or structure list with []
-``` json
-{
-  "type": "supplementaries:structure_map",
-  "item": "minecraft:emerald",
-  "structure": "minecraft:igloo",
-  "map_color": "0xff00ffff",
-  "map_name": "My Custom Map",
-  "map_marker": "supplementaries:igloo",
-  "price_min": 7,
-  "price_max": 13,
-  "price_secondary": {
-    "id": "minecraft:compass",
-    "Count": 1
-  },
-  "max_trades": 16,
-  "price_multiplier": 0.05,
-  "level": 2
-}
-```
-
-before 1.20
-``` json
-{
-  "structure": "minecraft:igloo",
-  "color": "0xff00ffff",
-  "mapName": "My Custom Map",
-  "villagerLevel": 1,
-  "minPrice": 7,
-  "maxPrice": 69,
-  "mapMarker": "supplementaries:igloo"
-}
-``` 
-
-### Custom Villager trades
-
-Similarly to what used above thanks to Moonlight you can also add custom trades to any villager (see its page).
-Located in `data/[villager mod id]/moonlight/villager_trades/[villager profession name]` folder.
-I suggest to check out the mod own data folder as an example for this.
-
-Here is the basic simple trade json type. Note that other more specialized ones exist. See mod datapack for example.
-
-Here only first 3 parameters are required, rest is optional.
+Example:
 
 ``` json
 {
-  "type": "simple",
-  "offer": {
-    "id": "minecraft:stone",
-    "Count": 1
-  },
-  "price": {
+  "wants": {
     "id": "minecraft:emerald",
-    "Count": 4
-  },
-  "price_secondary": {
-    "id": "minecraft:cobblestone",
-    "Count": 1
-  },
-  "max_trades": 16,
-  "price_multiplier": 0.05,
-  "xp": 5,
-  "level": 2
-}
-```
-
-You can also add biome variant trades as follows (1.21+):
-
-``` json
-{
-  "type": "villager_type_variant",
-  "default": {
-     "type": "simple",
-     //... trade content, same as above
-     
-  }
-  "trades_per_type":{
-    "minecraft:desert":{
-       "type": "simple"
-       // another trade content
-    },
-    "minecraft:jungle":{
-       "type": "simple"
-       // another trade content
+    "count": {
+      "type": "minecraft:uniform",
+      "min": 6,
+      "max": 11
     }
-  }
-
+  },
+  "additional_wants": {
+    "id": "minecraft:compass"
+  },
+  "gives": {
+    "id": "minecraft:map"
+  },
+  "given_item_modifiers": [
+    {
+      "function": "supplementaries:random_adventurer_map"
+    }
+  ],
+  "max_uses": 2,
+  "reputation_discount": 0.2,
+  "xp": 36
 }
 ```
 
-Supplementaries also adds other trade types, best way to tackle this is to just have a look at the mod data files and its own builtin trades [here ](https://github.com/MehVahdJukaar/Supplementaries/tree/master/common/src/main/resources/data/supplementaries/moonlight/villager_trades/red_merchant)for example.
+* `wants` is the item the villager asks for
+* `additional_wants` is optional. A second item the villager asks for
+* `gives` is the item the villager sells
+* `given_item_modifiers` is optional. A list of loot functions applied to the sold item. Supplementaries adds
+  `supplementaries:random_adventurer_map` and `supplementaries:wrap_in_present`
+* `max_uses` is optional. Default is 4
+* `reputation_discount` is optional. Default is 0
+* `xp` is optional. Default is 1
+* `merchant_predicate` is optional. A loot condition the villager must pass for the trade to show up
+* `double_trade_price_enchantments` is optional. Enchantments that double the extra price of an enchanted book
+* Maps to a structure use the vanilla `minecraft:exploration_map` loot function
 
-### Removing Custom Villager Trades
+### Trade Sets
 
-To remove a custom tarde simply place a json file in its location with the following content. This is very similar to how it's done for other data files for vanilla datapacks entries.
+* A trade set picks a number of random trades from a tag
+* It goes in `data/[datapackname]/trade_set`
+* The Red Merchant uses one
+
+Example:
 
 ``` json
 {
-  "type": "no_op"
+  "amount": 7,
+  "random_sequence": "supplementaries:trade_set/red_merchant",
+  "trades": "#supplementaries:red_merchant"
 }
 ```
 
-To remove all trades of a level use the type `remove_all_non_data` (only in newer versions)
+* `trades` is a villager trade tag. The tag goes in `data/[datapackname]/tags/villager_trade`
+* `amount` is the number of trades that get picked
+* `allow_duplicates` is optional. Default is false
+* `random_sequence` is optional. The id of the random sequence used to pick them
 
-``` json
-{
-  "type": "remove_all_non_data",
-  "level": 2
-}
-```
 
 ### Custom placeable books
 
@@ -247,51 +204,62 @@ Visuals file example:
 
 * The first variant whose `item_components` match the item is used. Leave them out on the last one to catch everything
   else
+* `has_components` is optional. A list of component ids the item must have, with any value, like `minecraft:dyed_color`.
+  Unlike `item_components` it does not fail if a component does not exist, so it works for components of other mods
+* `required_mods` is optional. A list of mod ids that must be loaded for the variant to be used
 * `models` is a list. If it has more than one, one is picked for each book in the pile
 * `model` is the model of the book
-* `color` is optional. A dye color or a hex number. It is used to avoid putting clashing colors next to each other
+* `color` is optional. A dye color or a hex number. It is used to avoid putting clashing colors next to each other. Also
+  the tint of quads with `tintindex` 0
+* `color` can also be `{"dyeable_default": "red"}`. Then the tint is the `dyed_color` of the item, and this color if it
+  has none
 * `neighbor_hue_shift` is optional. How different the color of the book below can be. Lower is pickier. Default is 1
 * `has_glint` is optional. Gives the book the enchantment glint
 
 ### Map Markers
-* This section allows one to register new custom map markers to the Custom Map Marker system that the mod adds
-* These are found in `data/[datapackname]/moonlight/map_markers` folder.
-* You will also have to provide a texture for it to use. This can be added in your resource pack under `assets/[packname]/textures/map_marker/[id].png`, where id is simply the name of the json you just added
-* `target_block` is a rule test and can be used to have a marker that represents a block. When that is there clicking on the block with a map will add the marker to it.
-* If you for example would want to add a to TNT blocks you would add something like this:
+
+* Adds custom markers to the map marker system of Moonlight
+* The data file goes in `data/[datapackname]/moonlight/map_marker/[id].json`
+* The texture goes in `assets/[packname]/textures/map/decorations/[id].png`, where id is the name of the json
+* All fields are optional. A bare `{}` file works
 
 ``` json
 {
-   "target_block": {
-     "block": "minecraft:tnt",
-     "predicate_type": "minecraft:block_match"
-   },
-   "name": "some text",
-   "rotation": 0.6,
-   "target_structures": "#minecraft:vilage",
-   "map_color": "0x2c292f"
- }
+  "target_block": {
+    "block": "minecraft:tnt",
+    "predicate_type": "minecraft:block_match"
+  },
+  "name": "some text",
+  "rotation": 0.6,
+  "target_structures": "#minecraft:village",
+  "map_color": "0x2c292f"
+}
 ```
-* If a structure is provided instead using `target_structure` these will be associated to that structure when a map that leads to one is generated.
-* Similarly `map_color` is the scribble color that a structure map which geneted with that marker will use. 
-* The name and rotation parameters will add a string text or make the marker rotate
-* All json content is optional. bare minimum is json existance
+
+* `target_block` is a rule test. Clicking a matching block with a map adds the marker to it
+* `target_structures` is a structure, a structure list or a structure tag. The marker is used for maps that lead to
+  those structures
+* `map_color` is the color of the scribbles on a structure map that uses this marker. Default is 0
+* `name` is the text shown for the marker
+* `rotation` is how much the marker is rotated. Default is 0
 
 ### Soft Fluids
-* Soft fluids is the internal data system used by Jars and Goblets
-* These are found in `data/[datapackname]/moonlight/soft_fluids` folder.
-* These differ from standard Forge Fluids as they never have a block form, aren't registered to the fluid registry and instead provide a system that is simpler and more focused on item interactions.
-* They are specifically designed to work well with bottles and bowls as well as allowing each fluid to inherit the food properties of said items
-* As such the base unit measure they use is 1 bottle as opposed to one bucket. This equals to 250MB in terms of forge fluids.
-* Some of their properties are:
-- `containers`: a list of items that contain and can provide this liquid. Each entry contains a filled and an empty item as well as the container capacity and can also include its fill and empty sound
-- `equivalent_fluids`: a list of equivalent forge fluids into which this will be converted when being passed through faucets to a forge tank or pipe
-- `food`: description of the item from which it should inherit the food properties. Food divider determines how much the stats gained from said item will be divided when drinking one unit of fluid.
+
+* Soft fluids are the system that Jars and Goblets use
+* The data file goes in `data/[datapackname]/moonlight/soft_fluid/[id].json`. The file name is the fluid id
+* They have no block form and are not in the fluid registry
+* Their base unit is 1 bottle, not 1 bucket
 * Take a look at the built-in pack for more examples
-* Here is an example of a possible fluid one might add to add support for one of their bottle "my_mod:my_bottle"
+
+Example for a fluid that comes in a modded bottle and bucket:
+
 ``` json
 {
-  "id": "my_mod:my_soft_fluid",
+  "still_texture": "minecraft:block/lava_still",
+  "flowing_texture": "minecraft:block/lava_flow",
+  "translation_key": "fluid.my_mod.my_soft_fluid",
+  "luminosity": 7,
+  "tint_method": "no_tint",
   "containers": [
     {
       "filled": [
@@ -305,88 +273,157 @@ Visuals file example:
         "my_mod:my_bucket"
       ],
       "empty": "minecraft:bucket",
-      "capacity": 4
+      "capacity": "BUCKET"
     }
   ],
   "equivalent_fluids": [
     "minecraft:lava"
   ],
-  "flowing_texture": "minecraft:blocks/lava_flowing",
-  "still_texture": "minecraft:blocks:blocks/lava_still",
   "food": {
     "divider": 1,
     "item": "minecraft:honey_bottle"
-  },
-  "luminosity": 7,
-  "tint_method": "no_tint",
-  "translation_key": "fluid.my_mod.my_soft_fluid"
+  }
 }
 ```
 
+* `still_texture` and `flowing_texture` are the textures of the fluid
+* `translation_key` is optional. The name of the fluid
+* `luminosity` is optional. Light level from 0 to 15. Default is 0
+* `emissivity` is optional. How bright the fluid renders, from 0 to 15. Default is 0
+* `color` is optional. The tint color, for example `#42a073`. Default is no color
+* `tint_method` is optional. `no_tint`, `flowing` or `still_and_flowing`. `flowing` tints only the flowing texture and
+  `still_and_flowing` tints both. They need gray textures. Default is `still_and_flowing`
+* `use_texture_from` is optional. The id of a fluid to copy the textures from
+* `containers` is optional. A list of items that hold this fluid
+* `containers.filled` is a list of the full items
+* `containers.empty` is the item left after emptying
+* `containers.capacity` is how many units the container holds. It is a number or one of `BOTTLE`, `BOWL`, `BUCKET`,
+  `BLOCK`
+* `containers.fill_sound` and `containers.empty_sound` are optional sound events
+* `equivalent_fluids` is optional. Fluids this converts to when it goes through a faucet into a tank or pipe
+* `food` is optional. The item the fluid takes its food properties from. `divider` is how much those properties get
+  divided per unit and is optional, default is 1
+* `preserved_components_from_item` is optional. A list of item components that stay on the fluid when it is put in a
+  container
+
 ### Hourglass Dusts
-* All parameters related to hourglass dusts can be tweaked via the jsons in the `hourglass_dusts `folder
-* Check out the already provided ones for an example, its self explanatory as they just contain texture and timing information. Heres an example
+
+* Sets how the items in an hourglass behave
+* The data file goes in `data/[datapackname]/hourglass_dusts`
+* Take a look at the built-in pack for more examples
+
 ``` json
 {
   "items": ["minecraft:blaze_powder"],
   "duration": 277,
-  "texture":  "supplementaries:block/hourglass_blaze"
+  "light_level": 6,
+  "texture": "supplementaries:block/hourglass_blaze"
 }
 ```
 
+* `items` is an item, a list of items or an item tag
+* `duration` is how long the hourglass runs, in ticks. It must be positive
+* `light_level` is optional. Light emitted by the hourglass, from 0 to 15. Default is 0
+* `texture` is optional. The texture of the dust
+* `ordering` is optional. The lowest value wins when an item is in more than one entry. Must be positive. Default is 0
+
+### Faucet Interactions
+
+* Lets a faucet take a fluid or an item from a block
+* The data file goes in `data/[datapackname]/faucet_interactions`
+* A file has either `fluid` or `item`
+
+``` json
+{
+  "target": {
+    "predicate_type": "minecraft:block_match",
+    "block": "minecraft:bone_block"
+  },
+  "fluid": {
+    "id": "moonlight:water",
+    "count": 1
+  },
+  "replace_with": "minecraft:air"
+}
+```
+
+* `target` is a rule test for the block the faucet takes from
+* `fluid` is a soft fluid stack. Use `item` instead to give an item stack, for example
+  `{"id": "minecraft:bone", "count": 1}`
+* `fluid.id` is the soft fluid
+* `fluid.count` is optional. Default is 1
+* `fluid.components` is optional. Component changes for the fluid
+* `replace_with` is optional. A block state that replaces the block after taking from it. Default is that the block
+  stays
+
 ### Flute Songs
-* This folder contains all the songs that will be added to the flute song list (you can view the mod builtin one to see all the existing songs)
+
+* The data files go in `data/[datapackname]/flute_songs`. They add songs to the flute song list. The built-in pack has
+  all the existing songs
 * To add new ones I advise against doing it manually and instead you can register your noteblocks contraptions ingame using the `/supplementaries record` command
 * To do so just type `/supplementaries record start`. This one can also be followed by an instrument list to limit the recording to said instruments.
 * Once the song has played just type `/supplementaries record stop [name]` where `[name]` is the file name you want to save it to. Here you also have an optional parameter to speed it up by a certain amount. 
 * The recorded song will be saved into your `/recorded_songs` folder in your minecraft installation directory. You can also immediately preview it by playing a flute: after the command is used, they will only play that specific song but only until your reload your game.
-* You can now open that file and edit the "weight" parameter which determines the frequency of that song when being selected by a flute
-* Now the only thing left to do is to take that file and add it to the `data/[your datapack namespace]/flute_songs/` folder in your of your datapack.
+* You can now open that file and edit the fields:
+  * `name` is the id of the song
+  * `notes` is the list of notes
+  * `tempo` is optional. Default is 1
+  * `credits` is optional. Default is empty
+  * `weight` is optional. How often a flute picks the song. Default is 100
+* Now the only thing left to do is to add that file to the `flute_songs` folder of your datapack.
 * Addotionally you can also convert `MIDI` songs to this format using the `midi_converter.py` script located in that folder in the mod files. Note that the song already needs to have some reasonably sized quantized time interval to play at a reasonable speed ingame
  
-### Placeable Blooks definitions and Mob head shaders
-Check out their respective folders in the mod resource/data pack
-
 ### Captured Mobs Properties
-* This folder contains information on how various mobs should be treated when captured by cages and jars
-* Here is what each parameter means. Note that only the first 3 here are needed, the rest is optional.
-* `owners`, a list of mob ids that this json should be applied to. Can contain ones that aren't installed too
-* `width_increment` and `height_increment`, used to virtually "increase" a mob hitbox when inside a container. This will make them render smaller. Useful for mobs whose hitbox does not match their model like a chicken for example whose head is way proud of their collision box.
-* `light_level`, light emitted by containers that contain this mob
-* `allowed_in` this is an alternative way to whitelist mobs inside a container. I still suggest using tags instead
-* `fish_index` if this valued is non zero it the mob will render as a 2d fish and this value will be used as its texture index on the "fishies" texture file
-* `animation` this can be either `none`, `land`, `air`, `floating`, or `builtin` and is used to apply a simple animation to the mob. Builtin is used for hardcoded ones like slime, land or air forces the mob to render on the ground even if it's a fliying mob or in the air and floating makes the mob float up and down.
-* `tick_mode` this is experimental and might cause issues. Allows mobs to tick inside containers. Can be either `none`, `client`, `server`, `both`
-* `force_fluid`, used for fish like mobs, will force a fluid to render alongside the mob. Should match what's inside their bucket.
-* `loot`, contains a set of `loot_table` and `chance`. These will be used to access a loot table at that location and roll it each tick with the specified chance
-* Below is an example json
+
+* Sets how mobs look and behave when captured by cages and jars
+* The data file goes in `data/[datapackname]/catchable_mobs_properties`
+* The file named `generic_fish` applies to all fish mobs without their own file
+
 ``` json
 {
   "owners": [
     "ecologics:firefly"
   ],
-  "animation": "floating",
   "width_increment": 0.0,
   "height_increment": 0.0,
+  "animation": "floating",
   "light_level": 9,
-  "force_fluid": "minecraft:honey",
+  "render_fluid": "moonlight:honey",
   "loot": {
     "loot_table": "test:my_table",
     "chance": 0.01
   },
-  "allowed_in":{
+  "allowed_in": {
     "cage": {
       "allow": true,
       "only_baby": false
     },
     "jar": {
-      "allow":true,
+      "allow": true,
       "only_baby": false
     }
   },
   "tick_mode": "client"
 }
 ```
+
+* `owners` is a list of mob ids. They can be from mods that are not installed
+* `width_increment` and `height_increment` make the hitbox bigger inside a container, so the mob renders smaller. Use
+  them for mobs whose hitbox does not match their model
+* `light_level` is optional. Light emitted by containers with this mob. Default is 0
+* `allowed_in` is optional. Allows or blocks the mob in cages and jars. Needs both `cage` and `jar`. Tags are the better
+  way to do this
+* `allowed_in.*.only_baby` is optional. Default is false
+* `fish_index` is optional. If not 0, the mob renders as a 2d fish. The value is the texture index in the "fishies"
+  texture. Default is 0
+* `animation` is optional. `none`, `land`, `air`, `floating` or `builtin`. `land` and `air` force the mob to render on
+  the ground or in the air. `floating` makes it bob up and down. `builtin` is for the hardcoded animations, like the
+  slime. Default is `none`
+* `tick_mode` is optional and experimental. Lets the mob tick inside containers. `none`, `client`, `server` or `both`.
+  Default is `none`
+* `render_fluid` is optional. A soft fluid that renders around the mob. Use it for mobs that live in a bucket
+* `loot` is optional. Rolls the loot table every tick with that chance. `loot_table` is the id of the table. `chance`
+  goes from 0 to 1
 
 ### Soap Cleaning
 
@@ -407,10 +444,12 @@ Example json:
 ``` 
 
 ### Mob Head Shaders
-These are found in the `mob_head_effects` RESOURCE PACK folder (yes not datapack one)
-Here is what one of those could look like. Note that the shader that's defined here is a post shader in the post shaders folder. The defined entities are what give the shader while in spectator while the item will apply it when worn.
 
-```json
+* Gives a screen shader to the player when they wear a mob head or spectate a mob
+* The file goes in `assets/[packname]/mob_head_effects`. It is a resource pack folder, not a datapack one
+* The shader itself is a post effect file in `assets/[packname]/post_effect`
+
+``` json
 {
   "items": [
     "minecraft:piglin_head"
@@ -423,14 +462,17 @@ Here is what one of those could look like. Note that the shader that's defined h
 }
 ```
 
+* `shader` is the id of the post effect
+* `items` is optional. The items that apply the shader when worn. Can be a single item or a list
+* `entity_types` is optional. The entities that apply the shader when the player spectates them
+
 ### Flower Box Models
-Found inside `flower_box_plants` RESOURCE PACK folder, these jsons allow you to add custom models for plants that go in flower boxes, both when normal mode or simple mode is enabled (tall flowers only).
-Note that to add a new plant to flower boxes, its item should also be tagged as `supplementaries:flower_box_tall_plantable` or `supplementaries:flower_box_plantable`.
 
-Here is an example json.
-Note that `items` can be a list too.
+* Adds custom models for plants in flower boxes
+* The file goes in `assets/[packname]/flower_box_plants`. It is a resource pack folder, not a datapack one
+* The item must also be in the tag `supplementaries:flower_box_plantable` or `supplementaries:flower_box_tall_plantable`
 
-```json
+``` json
 {
   "items": "minecraft:sugar_cane",
   "small_model": "supplementaries:special_models/plants/sugar_cane",
@@ -438,3 +480,6 @@ Note that `items` can be a list too.
 }
 ```
 
+* `items` is an item or a list of items
+* `small_model` is optional. The model used in normal mode
+* `big_model` is optional. The model used in simple mode, for tall plants
